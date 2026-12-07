@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "h79-7-staying-clean",
+  "title": "Staying clean",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Staying clean",
+      "body": "Clean hands, clean teeth, clean body.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Why keep clean?",
+      "body": "Germs are tiny living things that are too small to see.\nSome germs can make us sick.\nWashing gets rid of germs and keeps you feeling fresh."
+    },
+    {
+      "type": "image",
+      "title": "Wash your hands",
+      "src": "media/handwash-steps.svg",
+      "alt": "Five steps: wet, soap, scrub, rinse, dry",
+      "caption": "Wet, soap, scrub for at least 20 seconds, rinse, dry.\nScrub the backs of your hands, between your fingers\nand under your nails."
+    },
+    {
+      "type": "image",
+      "title": "When to wash your hands",
+      "src": "media/when-to-wash.svg",
+      "alt": "A checklist: after the toilet, before eating, after blowing your nose, after playing outside, after touching animals",
+      "caption": "Tip: humming \"Happy Birthday\" twice\ntakes about 20 seconds."
+    },
+    {
+      "type": "image",
+      "title": "Brush your teeth",
+      "src": "media/teeth.svg",
+      "alt": "A toothbrush and a clock showing 2 minutes",
+      "caption": "Brush twice a day, morning and night,\nfor about 2 minutes, with fluoride toothpaste.\nSpit out the toothpaste when you are done."
+    },
+    {
+      "type": "image",
+      "title": "Bath or shower",
+      "src": "media/bath.svg",
+      "alt": "A child in a bathtub full of bubbles",
+      "caption": "Wash your body and hair with soap and water,\nat least once or twice a week,\nand after you get very sweaty or muddy."
+    },
+    {
+      "type": "text",
+      "title": "Washing private parts",
+      "body": "Private parts need washing too.\nWash gently on the outside with warm water.\nA little gentle soap is OK on the outside only.\nNever wash inside the vagina. Rinse well and dry."
+    },
+    {
+      "type": "text",
+      "title": "Toilet time",
+      "body": "After using the toilet, wipe from front to back.\nThis is extra important for girls.\nThen wash your hands.\nPut on clean underwear every day."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "If your private parts itch, sting or hurt,\ntell a parent or another grown-up you trust.\nA doctor or nurse can help."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Wash hands together and count or sing for 20 seconds.\n• Check teeth brushing; many kids still need help to do it well.\n• Show your child how to wash and wipe, then let them do it in private.\n• Treat itching or soreness as a normal health question, not something shameful."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: About Handwashing\nCDC: Oral Health Tips for Children\nNHS: How to keep your teeth clean\nAmerican Academy of Dermatology: How often do children need to take a bath?\nDevon Sexual Health (NHS): Genital hygiene\nNationwide Children's Hospital: Personal Hygiene"
+    }
+  ]
+}

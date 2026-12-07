@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "ls46-4-manners-sharing",
+  "title": "Manners and sharing",
+  "ages": "4-6",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Manners and sharing",
+      "body": "Kind words and taking turns.\nThey help us play together.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "image",
+      "title": "Magic words",
+      "src": "media/magic-words.svg",
+      "alt": "Speech bubbles saying please, thank you and sorry",
+      "caption": "Say please. Say thank you.\nSay sorry when you hurt someone."
+    },
+    {
+      "type": "text",
+      "title": "Please and thank you",
+      "body": "Please: when you ask for something.\nThank you: when someone helps you.\nGrown-ups say them too."
+    },
+    {
+      "type": "image",
+      "title": "Taking turns",
+      "src": "media/turns.svg",
+      "alt": "Two children and one toy, with turn one and turn two",
+      "caption": "One toy? Take turns.\nFirst you, then me."
+    },
+    {
+      "type": "text",
+      "title": "Sharing feels good",
+      "body": "Sharing helps a friend smile.\nSharing means everyone gets a turn.\nWaiting is hard. You can do it."
+    },
+    {
+      "type": "image",
+      "title": "Use your words",
+      "src": "media/use-words.svg",
+      "alt": "A child asking Can I have a turn?",
+      "caption": "Use your words.\nAsk, then wait."
+    },
+    {
+      "type": "text",
+      "title": "When we both want it",
+      "body": "Pick another toy.\nDraw for who is first.\nAsk a grown-up to help."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Say please and thank you yourself; point out when you share.\n• Praise the exact thing: \"Thank you for sharing the blocks.\"\n• Say what to do (\"share your toys\"), not just what to stop.\n• Offer fixes: draw for first turn, or pick another toy."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "HealthyChildren.org (AAP): Social Development in Preschoolers: Learning How to Share & Cooperate\nHealthyChildren.org (AAP): How to Shape & Manage Your Young Child's Behavior\nCDC: Tips for Using Praise and Rewards"
+    }
+  ]
+}

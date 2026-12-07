@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns:tizen="http://tizen.org/ns/widgets" xmlns="http://www.w3.org/ns/widgets" id="http://tv-presenter.local/lessons" version="0.1.0" viewmodes="fullscreen">
+    <access origin="__ORIGIN__" subdomains="false"></access>
+    <tizen:application id="__APP_ID__" package="__PACKAGE_ID__" required_version="6.0"/>
+    <author href="http://tv-presenter.local" email="noreply@tv-presenter.local">TvPresenter</author>
+    <content src="index.html"/>
+    <description>Hosted lesson presenter shell for the family TV.</description>
+    <feature name="http://tizen.org/feature/screen.size.all"/>
+    <icon src="icon.png"/>
+    <tizen:metadata key="http://tizen.org/metadata/app_ui_type/base_screen_resolution" value="fullscreen"/>
+    <name>__APP_NAME__</name>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <tizen:profile name="tv"/>
+    <tizen:setting screen-orientation="landscape" context-menu="disable" background-support="disable" encryption="disable" install-location="auto" hwkey-event="enable"/>
+</widget>

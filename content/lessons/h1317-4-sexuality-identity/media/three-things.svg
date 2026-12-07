@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#f8f9fa"/>
+<rect x="70" y="60" width="480" height="520" rx="28" fill="#fff" stroke="#457b9d" stroke-width="6"/>
+<rect x="600" y="60" width="480" height="520" rx="28" fill="#fff" stroke="#2a9d8f" stroke-width="6"/>
+<rect x="1130" y="60" width="480" height="520" rx="28" fill="#fff" stroke="#e76f51" stroke-width="6"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<g font-size="44" font-weight="800">
+<text x="310" y="150" fill="#457b9d">Sex assigned</text>
+<text x="310" y="200" fill="#457b9d">at birth</text>
+<text x="840" y="150" fill="#2a9d8f">Gender</text>
+<text x="840" y="200" fill="#2a9d8f">identity</text>
+<text x="1370" y="150" fill="#e76f51">Sexual</text>
+<text x="1370" y="200" fill="#e76f51">orientation</text>
+</g>
+<g font-size="36" fill="#2b2d42">
+<text x="310" y="300">What a doctor</text>
+<text x="310" y="345">records when a baby</text>
+<text x="310" y="390">is born, based on</text>
+<text x="310" y="435">the baby's body</text>
+<text x="840" y="300">Your inner sense of</text>
+<text x="840" y="345">being a boy, a girl,</text>
+<text x="840" y="390">some of both,</text>
+<text x="840" y="435">or neither</text>
+<text x="1370" y="300">Who you are</text>
+<text x="1370" y="345">attracted to,</text>
+<text x="1370" y="390">romantically</text>
+<text x="1370" y="435">or sexually</text>
+</g>
+<g font-size="34" font-style="italic" fill="#6c757d">
+<text x="310" y="530">your body</text>
+<text x="840" y="530">who you are</text>
+<text x="1370" y="530">who you like</text>
+</g>
+</g>
+</svg>

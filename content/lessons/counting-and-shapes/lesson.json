@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "counting-and-shapes",
+  "title": "Counting & Shapes",
+  "ages": "5-7",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Counting & Shapes",
+      "body": "Today we will count things\nand meet some shapes!"
+    },
+    {
+      "type": "image",
+      "title": "Let's count!",
+      "src": "media/three-apples.svg",
+      "alt": "Three red apples in a row",
+      "caption": "Point to each apple and count: 1... 2... 3!\nThere are three apples."
+    },
+    {
+      "type": "image",
+      "title": "Count the stars",
+      "src": "media/five-stars.svg",
+      "alt": "Five yellow stars in a row",
+      "caption": "1, 2, 3, 4, 5. Five shining stars!"
+    },
+    {
+      "type": "video",
+      "title": "Count along!",
+      "src": "media/count-along.mp4",
+      "caption": "Say each number out loud when a square pops up."
+    },
+    {
+      "type": "text",
+      "title": "Shapes are everywhere",
+      "body": "A shape is the outline of a thing.\nLet's meet four shapes!"
+    },
+    {
+      "type": "image",
+      "title": "This is a circle",
+      "src": "media/circle.svg",
+      "alt": "A smiling blue circle",
+      "caption": "A circle is round, like a ball.\nIt has no corners at all."
+    },
+    {
+      "type": "image",
+      "title": "This is a square",
+      "src": "media/square.svg",
+      "alt": "A green square with its four corners marked",
+      "caption": "A square has 4 sides that are all the same.\nIt has 4 corners. Can you count them?"
+    },
+    {
+      "type": "image",
+      "title": "This is a triangle",
+      "src": "media/triangle.svg",
+      "alt": "A pink triangle with its three corners marked",
+      "caption": "A triangle has 3 sides and 3 corners."
+    },
+    {
+      "type": "image",
+      "title": "This is a rectangle",
+      "src": "media/rectangle.svg",
+      "alt": "A purple rectangle with its four corners marked",
+      "caption": "A rectangle has 4 sides: 2 long and 2 short.\nIt has 4 corners, like a door."
+    },
+    {
+      "type": "image",
+      "title": "How many triangles?",
+      "src": "media/shape-hunt.svg",
+      "alt": "Circles, squares, a rectangle and three pink triangles",
+      "caption": "Find the pink triangles and count them.\nDid you find 3? Great job!"
+    },
+    {
+      "type": "text",
+      "title": "Shape hunt!",
+      "body": "Look around the room.\nCan you find a circle?\nA square? A rectangle?\nYou are a shape detective!"
+    }
+  ]
+}

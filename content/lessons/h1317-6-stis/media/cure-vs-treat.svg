@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#f8f9fa"/>
+<rect x="60" y="40" width="760" height="560" rx="28" fill="#fff" stroke="#2a9d8f" stroke-width="6"/>
+<rect x="860" y="40" width="760" height="560" rx="28" fill="#fff" stroke="#457b9d" stroke-width="6"/>
+<g font-family="Arial, sans-serif" fill="#2b2d42">
+<text x="440" y="115" font-size="46" font-weight="800" fill="#2a9d8f" text-anchor="middle">Can be cured</text>
+<text x="440" y="165" font-size="32" fill="#495057" text-anchor="middle">with the right medicine</text>
+<g font-size="42" font-weight="700">
+<text x="140" y="270">Chlamydia</text>
+<text x="140" y="350">Gonorrhea</text>
+<text x="140" y="430">Syphilis</text>
+<text x="140" y="510">Trichomoniasis</text>
+</g>
+<text x="1240" y="115" font-size="46" font-weight="800" fill="#457b9d" text-anchor="middle">Viruses</text>
+<text x="1240" y="165" font-size="32" fill="#495057" text-anchor="middle">no cure, but they can be managed</text>
+<g font-size="38">
+<text x="920" y="260"><tspan font-weight="700">Herpes:</tspan> medicine controls</text>
+<text x="920" y="305">outbreaks</text>
+<text x="920" y="375"><tspan font-weight="700">HIV:</tspan> treatment keeps it</text>
+<text x="920" y="420">under control</text>
+<text x="920" y="490"><tspan font-weight="700">HPV:</tspan> most go away by</text>
+<text x="920" y="535">themselves in 2 years</text>
+</g>
+</g>
+</svg>

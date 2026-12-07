@@ -1,0 +1,11 @@
+[
+  { "id": "h1012-1-what-is-puberty", "title": "What is puberty?", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-2-all-bodies", "title": "Puberty for all bodies", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-3-periods", "title": "Periods, plainly", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-4-erections-voice", "title": "Erections, wet dreams and voice changes", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-5-hair-skin-smell", "title": "Hair, skin, sweat and smell", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-6-big-feelings", "title": "Big feelings and moods", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-7-friends-crushes", "title": "Friends, crushes and respect", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-8-safe-online", "title": "Staying safe online", "ages": "10-12", "cover": "media/cover.svg" },
+  { "id": "h1012-9-questions-kids-ask", "title": "Questions kids ask", "ages": "10-12", "cover": "media/cover.svg" }
+]

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "ls1012-2-media-literacy",
+  "title": "Media literacy: what is real online?",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Media literacy: what is real online?",
+      "body": "Learn to check what you see online:\nposts, photos, videos and ads."
+    },
+    {
+      "type": "image",
+      "title": "Ask questions first",
+      "src": "media/questions.svg",
+      "alt": "Five question boxes: who made it and why, who is it for, news or ad, who gains, how old is it",
+      "caption": "Good questions slow you down\nbefore you believe or share."
+    },
+    {
+      "type": "image",
+      "title": "Check other sources",
+      "src": "media/two-sources.svg",
+      "alt": "A big claim leads to two outlets checking it, then dig deeper if no one else reports it",
+      "caption": "See if other trusted outlets report the same story.\nA fact-check site can help too."
+    },
+    {
+      "type": "text",
+      "title": "Strong feelings are a clue",
+      "body": "Fake and misleading posts often aim for big emotions.\nIf a post makes you angry or scared,\npause and check it.\nHeadlines should match what is inside."
+    },
+    {
+      "type": "image",
+      "title": "Edited pictures and video",
+      "src": "media/edited.svg",
+      "alt": "Left: an original picture. Right: an edited or mixed picture",
+      "caption": "Photos and videos can be edited to bend the truth.\nHeavily edited pictures and videos are a warning sign."
+    },
+    {
+      "type": "text",
+      "title": "Influencers and ads",
+      "body": "Creators can be paid or given free products.\nThe law says that link must be easy to see.\nPlain words like \"ad\" or \"sponsored\" work.\nVague tags like \"sp\" do not."
+    },
+    {
+      "type": "image",
+      "title": "Is it an ad?",
+      "src": "media/ad-or-not.svg",
+      "alt": "Left: clear labels like ad and sponsored. Right: unclear tags like sp and spon",
+      "caption": "Ask: is this real news, or someone selling?\nLook for the label first."
+    },
+    {
+      "type": "text",
+      "title": "Everyone gets fooled",
+      "body": "Everyone misses fakes sometimes.\nPractice makes it easier.\nTry fact-checking games with your family.\nAsking for help is smart, not weak."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Pick one viral post together and check it.\n• Ask: who made this, and what do they want?\n• Try a reverse image search on a photo.\n• Say mistakes are normal and nothing to hide."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Common Sense Media: How to Help Kids Spot Misinformation and Disinformation\nFTC: Disclosures 101 for Social Media Influencers"
+    }
+  ]
+}

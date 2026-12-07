@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ls1317b-2-legal-basics",
+  "title": "Legal basics: rights, contracts and renting",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Legal basics: rights, contracts and renting",
+      "body": "The basics you will meet as a teen and a new adult.\nThis is general information, not legal advice."
+    },
+    {
+      "type": "text",
+      "title": "Laws vary by state",
+      "body": "In the US, many rules differ by state and city.\nAge rules for contracts and leases can differ too.\nFor a real situation, ask a legal aid group or a lawyer.\nThis lesson tells you where to start."
+    },
+    {
+      "type": "image",
+      "title": "If police stop you",
+      "src": "media/stop-rights.svg",
+      "alt": "Three cards: stay calm, know your rights, ask am I free to go",
+      "caption": "Staying calm can lower your risk. Rights matter even when an officer does not respect them. Learn the full guide from the ACLU."
+    },
+    {
+      "type": "text",
+      "title": "What is a contract?",
+      "body": "A contract is an agreement that can be enforced.\nPhone plans, jobs and leases are common examples.\nBreaking one is a civil matter, and it can cost money.\nRules for minors vary by state: ask before you sign."
+    },
+    {
+      "type": "image",
+      "title": "Before you sign",
+      "src": "media/read-sign.svg",
+      "alt": "Three steps: read it, ask, keep a copy",
+      "caption": "Take your time. A real deal can wait a day."
+    },
+    {
+      "type": "text",
+      "title": "Renting a place",
+      "body": "A lease is a contract between you and a landlord.\nRenter rules vary by state and city.\nSave the lease, texts and emails about the home.\nLegal aid groups can help with landlord problems."
+    },
+    {
+      "type": "text",
+      "title": "Rental history follows you",
+      "body": "Reports can include apartment rental history,\nincluding evictions and unpaid bills.\nThese can make it harder to get a lease, a job or a bank account.\nPay rent on time and keep records."
+    },
+    {
+      "type": "image",
+      "title": "Where to get free help",
+      "src": "media/free-help.svg",
+      "alt": "Three cards: LawHelp.org, Legal Services Corporation, USAGov phone line",
+      "caption": "Also: American Bar Association Free Legal Answers (not for criminal matters) and law school pro bono programs."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Walk through a real contract together, like a phone plan.\n• Ask: \"What would you do if an officer asked to search your bag?\"\n• Show them how to find your state's tenant rules.\n• Agree who they call first if they are in legal trouble."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "ACLU: Know Your Rights, Stopped by Police\nUSA.gov: Legal Aid\nCFPB: Specialty Consumer Reporting Agencies\nOther advice here is general, not sourced (see SOURCES.md)"
+    }
+  ]
+}

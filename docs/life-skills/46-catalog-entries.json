@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ls46-1-feelings",
+    "title": "Feelings and their names",
+    "ages": "4-6",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls46-2-safety-basics",
+    "title": "Staying safe: names, numbers and 911",
+    "ages": "4-6",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls46-3-body-safety",
+    "title": "My body belongs to me",
+    "ages": "4-6",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls46-4-manners-sharing",
+    "title": "Manners and sharing",
+    "ages": "4-6",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls46-5-daily-routines",
+    "title": "My daily routine: teeth, hands and getting dressed",
+    "ages": "4-6",
+    "cover": "media/cover.svg"
+  }
+]

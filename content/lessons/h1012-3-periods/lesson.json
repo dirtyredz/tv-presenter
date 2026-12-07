@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "h1012-3-periods",
+  "title": "Periods, plainly",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Periods, plainly",
+      "body": "Best watched with a grown-up.\nWhat a period is, how to get ready,\nand when to ask a doctor."
+    },
+    {
+      "type": "image",
+      "title": "The body parts involved",
+      "src": "media/uterus.svg",
+      "alt": "Simple diagram of the uterus with its lining, two ovaries, fallopian tubes, cervix and vagina",
+      "caption": "The uterus (womb) builds a soft lining\nabout once a month."
+    },
+    {
+      "type": "text",
+      "title": "What is a period?",
+      "body": "If no pregnancy starts,\nthe body does not need the lining.\nIt comes out through the vagina\nas blood over a few days.\nThat is a period."
+    },
+    {
+      "type": "image",
+      "title": "The cycle",
+      "src": "media/cycle.svg",
+      "alt": "A 28 day calendar with days 1 to 5 marked as period days",
+      "caption": "A period lasts 2 to 7 days, often about 5.\nIt is usually only a few tablespoons of blood."
+    },
+    {
+      "type": "text",
+      "title": "When will it start?",
+      "body": "Most first periods come between 10 and 15.\nThe average is about 12.\nClear or white discharge often starts\n6 to 12 months before.\nAt first, periods can be irregular."
+    },
+    {
+      "type": "image",
+      "title": "Period products",
+      "src": "media/products.svg",
+      "alt": "Four tiles: pad, tampon, period underwear, menstrual cup",
+      "caption": "Pick what works for you.\nA grown-up can help you try them."
+    },
+    {
+      "type": "text",
+      "title": "How often to change",
+      "body": "Pads: every few hours.\nTampons: every 4 to 8 hours,\nnever more than 8 hours.\nPeriod underwear: every 8 to 12 hours.\nCups: follow the instructions."
+    },
+    {
+      "type": "text",
+      "title": "Tampon safety",
+      "body": "Wash your hands first.\nUse the lowest absorbency you need.\nLeaving a tampon in too long can cause\na serious infection called toxic shock syndrome."
+    },
+    {
+      "type": "image",
+      "title": "Be ready",
+      "src": "media/period-kit.svg",
+      "alt": "A bag holding pads, clean underwear and wipes",
+      "caption": "Keep a small kit in your school bag,\nso a first period is no big surprise."
+    },
+    {
+      "type": "image",
+      "title": "Cramps",
+      "src": "media/cramps.svg",
+      "alt": "Four tiles: warm heat on the tummy, gentle exercise, warm bath or shower, pain medicine with a grown-up",
+      "caption": "Cramps happen when the uterus tightens.\nThese things can help."
+    },
+    {
+      "type": "image",
+      "title": "Track your period",
+      "src": "media/track.svg",
+      "alt": "A paper calendar and a phone app",
+      "caption": "Mark day 1 each time.\nIt helps you, and it helps your doctor."
+    },
+    {
+      "type": "text",
+      "title": "When to see a doctor",
+      "body": "No period by age 15.\nSoaking a pad or tampon every 1 to 2 hours.\nBleeding for more than 7 days.\nPain that stops you doing normal things.\nStill irregular after 2 years."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: talk before the first period.\nBuild a period kit together.\nPeriods are healthy, not dirty or shameful.\nEveryone should know this, all genders."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "KidsHealth (Nemours): All About Periods\nAAP: Menstrual Disorders in Teens\nCDC: Menstrual Hygiene\nNHS: Periods; Period pain;\nToxic shock syndrome"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "version": 2,
+  "title": "Learn",
+  "sections": [
+    {
+      "id": "alphabet-and-numbers",
+      "title": "Alphabet & Numbers",
+      "lessons": [
+        {
+          "id": "alphabet",
+          "title": "The Alphabet",
+          "ages": "4-6",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "numbers",
+          "title": "Numbers 1 to 10",
+          "ages": "4-6",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "lessons",
+      "title": "Lessons",
+      "lessons": [
+        {
+          "id": "counting-and-shapes",
+          "title": "Counting & Shapes",
+          "ages": "5-7",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "health-7-9",
+      "title": "My Body, My Rules (ages 7-9)",
+      "lessons": [
+        {
+          "id": "h79-1-body-names",
+          "title": "Body parts have real names",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h79-2-public-private",
+          "title": "Public and private",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h79-3-my-body-my-rules",
+          "title": "My body belongs to me",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h79-4-safe-unsafe-touch",
+          "title": "Safe touch and unsafe touch",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h79-5-trusted-adults",
+          "title": "Who are my trusted adults?",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h79-6-growing-changing",
+          "title": "Growing and changing",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h79-7-staying-clean",
+          "title": "Staying clean",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h79-8-feelings",
+          "title": "Feelings are OK",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "health-10-12",
+      "title": "Growing Up (ages 10-12)",
+      "lessons": [
+        {
+          "id": "h1012-1-what-is-puberty",
+          "title": "What is puberty?",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-2-all-bodies",
+          "title": "Puberty for all bodies",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-3-periods",
+          "title": "Periods, plainly",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-4-erections-voice",
+          "title": "Erections, wet dreams and voice changes",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-5-hair-skin-smell",
+          "title": "Hair, skin, sweat and smell",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-6-big-feelings",
+          "title": "Big feelings and moods",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-7-friends-crushes",
+          "title": "Friends, crushes and respect",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-8-safe-online",
+          "title": "Staying safe online",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1012-9-questions-kids-ask",
+          "title": "Questions kids ask",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "health-13-17",
+      "title": "Sex, Health & Relationships (ages 13-17)",
+      "lessons": [
+        {
+          "id": "h1317-1-reproduction",
+          "title": "How reproduction works",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-2-consent",
+          "title": "Consent",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-3-healthy-relationships",
+          "title": "Healthy and unhealthy relationships",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-4-sexuality-identity",
+          "title": "Sexuality and identity",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-5-contraception",
+          "title": "Contraception",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-6-stis",
+          "title": "STIs: protection and testing",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-7-pregnancy-choices",
+          "title": "Pregnancy and your choices",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-8-online-images",
+          "title": "Online safety and images",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-9-porn",
+          "title": "Pornography and what it is not",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "h1317-10-mind-body",
+          "title": "Looking after your mind and body",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "life-4-6",
+      "title": "Life Skills: Little Ones (ages 4-6)",
+      "lessons": [
+        {
+          "id": "ls46-1-feelings",
+          "title": "Feelings and their names",
+          "ages": "4-6",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls46-2-safety-basics",
+          "title": "Staying safe: names, numbers and 911",
+          "ages": "4-6",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls46-3-body-safety",
+          "title": "My body belongs to me",
+          "ages": "4-6",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls46-4-manners-sharing",
+          "title": "Manners and sharing",
+          "ages": "4-6",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls46-5-daily-routines",
+          "title": "My daily routine: teeth, hands and getting dressed",
+          "ages": "4-6",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "life-79",
+      "title": "Life Skills: Ages 7-9",
+      "lessons": [
+        {
+          "id": "ls79-1-money-basics",
+          "title": "Money basics",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls79-2-online-safety",
+          "title": "Staying safe online",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls79-3-kitchen-home-safety",
+          "title": "Kitchen and home safety",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls79-4-friendship-skills",
+          "title": "Friendship skills",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls79-5-first-aid-basics",
+          "title": "First aid basics",
+          "ages": "7-9",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "life-10-12",
+      "title": "Life Skills: Ages 10-12",
+      "lessons": [
+        {
+          "id": "ls1012-1-money",
+          "title": "Money: budgets, interest and ads",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1012-2-media-literacy",
+          "title": "Media literacy: what is real online?",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1012-3-social-media-phones",
+          "title": "Social media and phones",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1012-4-mental-health",
+          "title": "Stress, worry, sleep and getting help",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1012-5-cooking-laundry",
+          "title": "Cooking, recipes and laundry",
+          "ages": "10-12",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "life-13-17-a",
+      "title": "Life Skills: Teens Part 1 (ages 13-17)",
+      "lessons": [
+        {
+          "id": "ls1317a-1-personal-finance",
+          "title": "Money basics for real life",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1317a-2-adulting",
+          "title": "Adulting: the everyday basics",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1317a-3-car-and-driving",
+          "title": "Cars, insurance and being safe",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        }
+      ]
+    },
+    {
+      "id": "life-13-17-b",
+      "title": "Life Skills: Teens Part 2 (ages 13-17)",
+      "lessons": [
+        {
+          "id": "ls1317b-1-substances",
+          "title": "Alcohol, vaping, cannabis and fentanyl: the facts",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1317b-2-legal-basics",
+          "title": "Legal basics: rights, contracts and renting",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1317b-3-mental-health",
+          "title": "Mental health: depression, self-harm and helping a friend",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ls1317b-4-home-car-maintenance",
+          "title": "Household and car maintenance basics",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        }
+      ]
+    }
+  ]
+}

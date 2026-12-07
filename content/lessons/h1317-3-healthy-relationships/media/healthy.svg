@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#f1faee"/>
+<g font-family="Arial, sans-serif" fill="#2b2d42">
+<g transform="translate(80,70)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Respect</text></g>
+<g transform="translate(80,210)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Trust</text></g>
+<g transform="translate(80,350)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Honesty</text></g>
+<g transform="translate(80,490)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Support</text></g>
+<g transform="translate(870,70)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Fairness (give and take)</text></g>
+<g transform="translate(870,210)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Your own friends and interests</text></g>
+<g transform="translate(870,350)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Good communication</text></g>
+<g transform="translate(870,490)"><circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="54" font-size="38" font-weight="700">Your boundaries are respected</text></g>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "name": "tv-presenter",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/content/preview.ps1"
+  },
+  "dependencies": {
+    "reveal.js": "6.0.2"
+  },
+  "devDependencies": {
+    "acorn": "8.19.0"
+  }
+}

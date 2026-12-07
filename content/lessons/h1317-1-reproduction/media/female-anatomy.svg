@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#fffaf0"/>
+<g fill="none" stroke="#b5385a" stroke-width="14" stroke-linecap="round">
+<path d="M728,190 C660,130 590,130 560,195"/>
+<path d="M952,190 C1020,130 1090,130 1120,195"/>
+</g>
+<ellipse cx="555" cy="250" rx="48" ry="32" fill="#ffd6a5" stroke="#c97c1a" stroke-width="6"/>
+<ellipse cx="1125" cy="250" rx="48" ry="32" fill="#ffd6a5" stroke="#c97c1a" stroke-width="6"/>
+<path d="M720,200 Q720,130 840,130 Q960,130 960,200 L905,385 L775,385 Z" fill="#f4a6b8" stroke="#b5385a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M745,205 Q745,165 840,165 Q935,165 935,205 L885,355 L795,355 Z" fill="#fbd3dd"/>
+<rect x="790" y="380" width="100" height="55" rx="18" fill="#ee8fa6" stroke="#b5385a" stroke-width="6"/>
+<rect x="805" y="430" width="70" height="160" rx="26" fill="#f7c6d2" stroke="#b5385a" stroke-width="6"/>
+<g stroke="#6c757d" stroke-width="3">
+<line x1="420" y1="120" x2="625" y2="150"/>
+<line x1="420" y1="265" x2="505" y2="252"/>
+<line x1="420" y1="520" x2="805" y2="520"/>
+<line x1="1260" y1="400" x2="890" y2="405"/>
+<line x1="1260" y1="320" x2="918" y2="320"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#2b2d42">
+<text x="410" y="132" text-anchor="end">Fallopian tube</text>
+<text x="410" y="278" text-anchor="end">Ovary</text>
+<text x="410" y="533" text-anchor="end">Vagina</text>
+<text x="1270" y="333">Uterus (womb)</text>
+<text x="1270" y="413">Cervix</text>
+</g>
+<text x="840" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#6c757d">Simplified front view</text>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "h1317-2-consent",
+  "title": "Consent",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Consent",
+      "body": "What a real yes looks like,\nand what is never a yes.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "text",
+      "title": "What consent means",
+      "body": "Consent means everyone involved\nclearly and freely agrees to take part.\nIt can be shown in words or actions,\nbut it must be clear.\nIf you are not sure, ask."
+    },
+    {
+      "type": "image",
+      "title": "A real yes is...",
+      "src": "media/consent-checklist.svg",
+      "alt": "Six ticks: freely given, enthusiastic, ongoing, reversible, informed, specific",
+      "caption": "Consent needs all of these, every time."
+    },
+    {
+      "type": "text",
+      "title": "You can change your mind",
+      "body": "Anyone can stop at any time,\neven after saying yes.\nYes once is not yes forever.\nStopping does not need the word no.\nWhen someone wants to stop, you stop."
+    },
+    {
+      "type": "image",
+      "title": "This is not a yes",
+      "src": "media/not-consent.svg",
+      "alt": "Six crosses: silence or no answer, freezing up, giving in to pressure, asleep or passed out, very drunk or high, a yes from last time",
+      "caption": "If someone can't say no, they can't say yes."
+    },
+    {
+      "type": "text",
+      "title": "Pressure is not consent",
+      "body": "No one should be forced or pressured.\nThreats, guilt or nagging are pressure.\nSo is threatening to break up\nor to share secrets or images.\nA partner who respects you takes no\nfor an answer."
+    },
+    {
+      "type": "text",
+      "title": "Alcohol and drugs",
+      "body": "Alcohol and drugs cloud judgment.\nSomeone who is very drunk or high\nmay not be able to consent.\nSomeone asleep or not aware\ncannot consent."
+    },
+    {
+      "type": "text",
+      "title": "The law",
+      "body": "Every place sets an age of consent.\nIn the US it is 16 to 18,\ndepending on the state.\nOther countries differ.\nLook up the law where you live.\nThese laws are there to protect you."
+    },
+    {
+      "type": "text",
+      "title": "If something happened",
+      "body": "It is never your fault.\nTell a trusted adult as soon as you can.\nIn the US: RAINN, call 800-656-HOPE\n(800-656-4673), any time.\nElsewhere: search for your local helpline."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "How would you check that someone\nreally wants to?\nHow would you say no or stop?\nParents: promise to help, with no blame,\nwhatever happened."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "NYC Health: Sexual Consent\nKids Helpline: All about consent\nBrook: Sex and Consent\nAAP (HealthyChildren.org):\nHealthy Decisions About Sex\nUS HHS: Statutory Rape, state laws\nRAINN: National Sexual Assault Hotline"
+    }
+  ]
+}

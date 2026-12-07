@@ -1,0 +1,19 @@
+{
+  "default": "familyroom",
+  "tvs": {
+    "familyroom": {
+      "name": "family room tv",
+      "ip": "192.0.2.10",
+      "model": "UN65CU8000BXZA",
+      "year": 2023,
+      "duid": "uuid:00000000-0000-0000-0000-000000000000"
+    },
+    "parents": {
+      "name": "parents tv",
+      "ip": "192.0.2.11",
+      "model": "UN43TU7000BXZA",
+      "year": 2020,
+      "duid": "uuid:00000000-0000-0000-0000-000000000000"
+    }
+  }
+}

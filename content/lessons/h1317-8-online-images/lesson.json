@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "h1317-8-online-images",
+  "title": "Online safety and images",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Online safety and images",
+      "body": "Sexting, pressure to send images,\nsextortion, and what to do\nif something goes wrong.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "text",
+      "title": "Once it is sent",
+      "body": "Once an image is shared,\nit is out of your control.\nYou can never truly take it back.\nIt may be passed around\nwithout your permission."
+    },
+    {
+      "type": "text",
+      "title": "Pressure is not OK",
+      "body": "Many teens are asked for images\nby a partner or crush.\nAnyone who pressures you to send one\nis not someone you should trust.\nYou can say no, leave the chat\nor block them."
+    },
+    {
+      "type": "text",
+      "title": "Never forward an image",
+      "body": "Forwarding someone's image\nis a major violation of trust.\nIt can hurt them badly.\nIf you get one, don't share it:\ntell a trusted adult."
+    },
+    {
+      "type": "text",
+      "title": "The law",
+      "body": "Sexual images of anyone under 18\ncan break the law, even between teens.\nTeens can get in trouble with\ntheir school or the police.\nLaws vary by state and country."
+    },
+    {
+      "type": "text",
+      "title": "What sextortion is",
+      "body": "Someone gets a sexual image of you,\nthen threatens to share it\nunless you pay or send more.\nBlackmailers often pretend to be\nyounger, or someone they are not."
+    },
+    {
+      "type": "image",
+      "title": "If it happens to you",
+      "src": "media/sextortion-steps.svg",
+      "alt": "Six steps: 1 don't pay or send more, 2 block the person, 3 don't delete the messages, 4 report the account, 5 tell a trusted adult, 6 use Take It Down",
+      "caption": "Paying rarely stops the blackmail.\nThe blackmailer is to blame, not you."
+    },
+    {
+      "type": "image",
+      "title": "Getting images taken down",
+      "src": "media/take-down.svg",
+      "alt": "Three services: Take It Down at takeitdown.ncmec.org, the image stays on your device and you can stay anonymous; CyberTipline at report.cybertip.org or 1-800-843-5678; UK Report Remove at childline.org.uk/remove for under 18s, Childline 0800 1111",
+      "caption": "For images taken when you were under 18."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "What would you do if someone\nasked you for an image?\nParents: promise they won't be in trouble\nfor telling you, and keep that promise."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "NCMEC: Sextortion; Take It Down;\nCyberTipline; NetSmartz: Sexting\nAAP: Many states prosecute teen sexting\nIWF and Childline: Report Remove"
+    }
+  ]
+}

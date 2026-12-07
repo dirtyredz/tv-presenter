@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "h1012-2-all-bodies",
+  "title": "Puberty for all bodies",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Puberty for all bodies",
+      "body": "Best watched with a grown-up.\nSome changes happen to everyone.\nSome depend on your body."
+    },
+    {
+      "type": "image",
+      "title": "Changes for everyone",
+      "src": "media/same-for-everyone.svg",
+      "alt": "Five tiles: growth spurt, new body hair, more sweat and smell, spots, new feelings",
+      "caption": "Almost everyone grows taller, gets new hair,\nsweats more and may get spots."
+    },
+    {
+      "type": "text",
+      "title": "Two kinds of bodies",
+      "body": "Most bodies have either ovaries or testes.\nOvaries make the hormone estrogen.\nTestes make the hormone testosterone.\nThese hormones lead the changes."
+    },
+    {
+      "type": "image",
+      "title": "Bodies with ovaries",
+      "src": "media/ovaries-changes.svg",
+      "alt": "Four tiles: breasts start to grow, hips get wider, hair under arms and pubic hair, periods start",
+      "caption": "Small bumps under the nipples, called breast buds,\nare often the first sign."
+    },
+    {
+      "type": "text",
+      "title": "Then, periods",
+      "body": "A first period usually comes\nabout 2 to 3 years after breast buds.\nIn the US, the average age is about 12.\nWe learn more in the next lesson."
+    },
+    {
+      "type": "image",
+      "title": "Bodies with testes",
+      "src": "media/testes-changes.svg",
+      "alt": "Four tiles: testicles and penis grow, voice gets deeper, hair on face and body, shoulders and muscles grow",
+      "caption": "The testicles getting bigger\nis usually the first sign."
+    },
+    {
+      "type": "text",
+      "title": "Also normal",
+      "body": "Erections can happen for no reason.\nThe voice may crack for a while.\nSome boys get a tender bump\nunder a nipple. It usually goes away."
+    },
+    {
+      "type": "image",
+      "title": "Every body is different",
+      "src": "media/every-body.svg",
+      "alt": "Five figures of different heights and shapes with a heart",
+      "caption": "Some kids change early, some later.\nNever tease anyone about their body."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: use the real names for body parts.\nExplain changes for all bodies, not just theirs.\nTalk about respect and no teasing.\nAsk what they have heard at school."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "AAP HealthyChildren.org: Physical Development\nin Girls / in Boys: What to Expect\nAAP: Concerns Boys Have About Puberty\nNHS: Early or delayed puberty"
+    }
+  ]
+}

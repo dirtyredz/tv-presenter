@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "ls79-5-first-aid-basics",
+  "title": "First aid basics",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "First aid basics",
+      "body": "Cuts, nosebleeds and burns, and when to get help.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Get a grown-up first",
+      "body": "For any injury, tell a grown-up right away.\nIf it is serious, call 911.\nSerious means not breathing, choking,\nnot waking up, or lots of bleeding."
+    },
+    {
+      "type": "image",
+      "title": "Calling 911",
+      "src": "media/call-911.svg",
+      "alt": "Three circles: what happened, where are you, who needs help",
+      "caption": "The helper will ask these questions.\nGive as much detail as you can.\nThey may tell you what to do until help comes."
+    },
+    {
+      "type": "text",
+      "title": "Cuts and scrapes",
+      "body": "Tell a grown-up. Wash your hands.\nRinse the cut with water.\nPress with a clean cloth for 5 to 10 minutes.\nCover it with a clean bandage.\nBleeding that will not stop? Get help now."
+    },
+    {
+      "type": "image",
+      "title": "A small cut",
+      "src": "media/cut-steps.svg",
+      "alt": "Three circles: rinse, press, cover",
+      "caption": "Do not peek while you press.\nA deep cut or spurting blood needs 911."
+    },
+    {
+      "type": "image",
+      "title": "Nosebleeds",
+      "src": "media/nosebleed.svg",
+      "alt": "A child with a nosebleed and four steps to stop it",
+      "caption": "Pinch the soft part of the nose, not the bone.\nKeep pinching about 15 minutes.\nIt keeps going or is very heavy? Get a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Burns",
+      "body": "Tell a grown-up right away.\nRun cool water on the burn until it hurts less.\nDo not use ice, butter or grease.\nDo not pop blisters.\nCover it loosely with a clean cloth."
+    },
+    {
+      "type": "image",
+      "title": "Burn care",
+      "src": "media/burn.svg",
+      "alt": "A tap with cool water running over a hand, and a no ice or butter warning",
+      "caption": "Big burns, or burns on face, hands or feet, need a doctor.\nFire, electric or chemical burns: call 911."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Practise the 911 questions; make sure they know their address.\n• Take a Red Cross class; guidance can differ slightly (burn cooling is 5-10 minutes by different sources).\n• Keep a first aid kit where the child can find it.\n• Call the doctor for signs of infection: redness, swelling, pus, fever."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Nemours KidsHealth: What to Do About Cuts; What to Do About Burns; Nosebleeds in Kids; Teaching Your Child How to Use 911\nAAP HealthyChildren.org: First Aid for Burns: Parent FAQs\nAAP HealthyChildren.org: Treating Cuts | Red Cross: CPR and First Aid Training for Parents"
+    }
+  ]
+}

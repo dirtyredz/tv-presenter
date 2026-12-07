@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "h79-2-public-private",
+  "title": "Public and private",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Public and private",
+      "body": "Some things are public.\nSome things are private.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "What does public mean?",
+      "body": "Public means other people can see you or join in.\nThe park, the classroom and the kitchen are public places."
+    },
+    {
+      "type": "text",
+      "title": "What does private mean?",
+      "body": "Private means just for you,\nor just for you and people you choose.\nA bathroom, or your bedroom with the door shut,\ncan be a private place."
+    },
+    {
+      "type": "image",
+      "title": "Public places and private places",
+      "src": "media/places.svg",
+      "alt": "Left: children playing in a park, labelled public. Right: a bathroom door and a bedroom door, labelled private",
+      "caption": "Public: the park, school, the kitchen.\nPrivate: the bathroom, your bedroom with the door closed."
+    },
+    {
+      "type": "image",
+      "title": "Private parts",
+      "src": "media/swimsuit-rule.svg",
+      "alt": "Two children in swimsuits; the swimsuit areas are marked",
+      "caption": "Your private parts are the parts\nyour underwear or swimsuit covers."
+    },
+    {
+      "type": "text",
+      "title": "Keep private parts covered",
+      "body": "When we are in public,\nwe keep our private parts covered with clothes."
+    },
+    {
+      "type": "text",
+      "title": "Private things, private places",
+      "body": "Using the toilet, getting changed and bathing are private.\nTouching your own private parts is private too.\nIt is OK, but only in a private place."
+    },
+    {
+      "type": "image",
+      "title": "Knock first",
+      "src": "media/knock.svg",
+      "alt": "A child knocking on a closed door",
+      "caption": "Knock on a closed bathroom or bedroom door and wait.\nOthers should knock for you, too."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "If you are not sure whether something is public or private,\nask a parent or another grown-up you trust."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Play \"public or private?\": name a place or an action and let your child decide.\n• Give your child privacy to use the toilet and change when they are ready.\n• If you see self-touching, calmly say it is OK but private; no scolding.\n• Knock before entering their room, to show what privacy looks like."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "AAP HealthyChildren.org: Sexual Behaviors in Young Children\nNemours KidsHealth: Teaching Kids About Their Bodies\nAmerican Academy of Pediatrics: 10 Tips for Parents to Teach Children about Body Safety and Boundaries"
+    }
+  ]
+}

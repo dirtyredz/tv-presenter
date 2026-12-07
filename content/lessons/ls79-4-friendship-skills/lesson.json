@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ls79-4-friendship-skills",
+  "title": "Friendship skills",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Friendship skills",
+      "body": "Being a good friend, handling teasing, and what to do about bullying.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Being a good friend",
+      "body": "A good friend is kind and includes others.\nYou can be friends with kids from other groups,\nother ages and with other interests.\nDo not join in on gossip about others."
+    },
+    {
+      "type": "image",
+      "title": "Include others",
+      "src": "media/include.svg",
+      "alt": "A row of four smiling faces with a gap for one more",
+      "caption": "If someone is left out, invite them in.\nStand up for kids who are left out."
+    },
+    {
+      "type": "text",
+      "title": "Teasing",
+      "body": "Joking around that both people enjoy is fine.\nIt is not fine when it hurts someone.\nTeasing that is hurtful and keeps happening can be bullying.\nIf a friend says stop, stop."
+    },
+    {
+      "type": "image",
+      "title": "Joking or hurting?",
+      "src": "media/tease-or-hurt.svg",
+      "alt": "Left: two smiling kids labelled playful. Right: one smiling and one sad kid labelled hurtful",
+      "caption": "Ask yourself: is everyone having fun?"
+    },
+    {
+      "type": "text",
+      "title": "What is bullying?",
+      "body": "Bullying is when kids hurt someone on purpose.\nOne kid has more power than the other.\nIt can be hitting, name-calling, threats,\nspreading rumors or online meanness."
+    },
+    {
+      "type": "image",
+      "title": "If you are bullied",
+      "src": "media/bullied-steps.svg",
+      "alt": "Three circles: say stop, walk away, tell a grown-up",
+      "caption": "Do not fight back. That can make things worse.\nAlways tell a grown-up. They can help make a plan."
+    },
+    {
+      "type": "text",
+      "title": "If you see bullying",
+      "body": "Do not join in or laugh.\nHelp the kid by being kind to them.\nTell a trusted grown-up.\nTelling is how you help, not how you get in trouble."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask: \"Who do you sit with? Is anyone left out?\"\n• Explain the difference between rude, mean and bullying: repeated, on purpose, unequal power.\n• Tell the child it is never their fault, and practice the \"stop\" voice.\n• If it keeps happening, tell the school; for danger call 911, and 988 for emotional crisis."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Nemours KidsHealth: Helping Kids Deal With Bullies\nNemours KidsHealth: Helping Kids Cope With Cliques\nStopBullying.gov: What Is Bullying; What Kids Can Do"
+    }
+  ]
+}

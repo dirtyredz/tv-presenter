@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "ls46-2-safety-basics",
+  "title": "Staying safe: names, numbers and 911",
+  "ages": "4-6",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Staying safe",
+      "body": "Know your name.\nKnow who to call.\nKnow how to ask for help.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "image",
+      "title": "All about me",
+      "src": "media/my-info.svg",
+      "alt": "A card to fill in with my name and my grown-up's name and phone number",
+      "caption": "Fill this in with a grown-up.\nPractise saying it out loud."
+    },
+    {
+      "type": "image",
+      "title": "My address",
+      "src": "media/my-address.svg",
+      "alt": "A house with a blank line for my address",
+      "caption": "Practise your address with a grown-up.\nSay it again and again."
+    },
+    {
+      "type": "text",
+      "title": "When do I call 911?",
+      "body": "911 is for when someone needs help right now.\nA fire. Someone hurt badly. Someone cannot breathe.\nNot for games or when you are bored."
+    },
+    {
+      "type": "image",
+      "title": "How to call 911",
+      "src": "media/call-911.svg",
+      "alt": "A phone showing 911",
+      "caption": "Say \"nine-one-one\".\nTell them where you live.\nStay on the phone."
+    },
+    {
+      "type": "text",
+      "title": "The helper on the phone",
+      "body": "911 helpers talk to kids all the time.\nThey are kind.\nAnswer their questions.\nStay on the phone until they say it is okay."
+    },
+    {
+      "type": "image",
+      "title": "Lost in a store?",
+      "src": "media/lost.svg",
+      "alt": "A child standing still near the front of a store, then asking a worker for help",
+      "caption": "Stay in the store, near the front.\nAsk a cashier or a worker for help.\nSay \"I am lost.\""
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Practise name, your number and address until they are memorised (add apartment number).\n• Role-play a 911 call and teach \"nine-one-one\".\n• Make a lost-in-a-store plan: ask a cashier or a store worker.\n• Kids should never go to the parking lot to look for you."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Nemours KidsHealth: Teaching Your Child How to Use 911\nNational Emergency Number Association: 9-1-1 Tips & Guidelines\nNemours KidsHealth: Preventing Abductions"
+    }
+  ]
+}

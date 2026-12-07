@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "h1317-4-sexuality-identity",
+  "title": "Sexuality and identity",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Sexuality and identity",
+      "body": "Who you are and who you like,\nexplained plainly and with respect.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "image",
+      "title": "Three different things",
+      "src": "media/three-things.svg",
+      "alt": "Three cards: sex assigned at birth (your body), gender identity (who you are), sexual orientation (who you like)",
+      "caption": "These are three separate ideas."
+    },
+    {
+      "type": "text",
+      "title": "Gender identity",
+      "body": "Cisgender: your gender identity matches\nthe sex you were assigned at birth.\nTransgender: it is different.\nNonbinary: not feeling only like a boy\nor a girl, or feeling some of both.\nIt often becomes clearer over time."
+    },
+    {
+      "type": "text",
+      "title": "Sexual orientation",
+      "body": "Straight: attracted to another gender.\nGay or lesbian: to the same gender.\nBisexual: to more than one gender.\nAsexual: may not feel sexual attraction.\nThere are other words too."
+    },
+    {
+      "type": "text",
+      "title": "Not a choice",
+      "body": "People don't pick their orientation,\njust as they don't pick their height.\nExperts think things like genes\nand hormones play a part.\nSome people know early, others later.\nIt is OK to take time to figure it out."
+    },
+    {
+      "type": "image",
+      "title": "Why respect matters",
+      "src": "media/stigma-chart.svg",
+      "alt": "Bar chart: 29 percent of LGBTQ+ students were bullied at school versus 16 percent of other students; 65 percent felt sad or hopeless versus 31 percent",
+      "caption": "Experts link this to bullying and rejection,\nnot to who the teens are."
+    },
+    {
+      "type": "text",
+      "title": "Everyone deserves respect",
+      "body": "Every teen deserves to be safe\nand respected.\nNo one should be bullied for who they are.\nTeens who feel loved and accepted\nfor who they are have a much easier time."
+    },
+    {
+      "type": "text",
+      "title": "Where to find support",
+      "body": "Talk to a parent or trusted adult.\nThe Trevor Project (US, LGBTQ+ youth):\ncall 866-488-7386 or text START to 678-678\nCrisis: call or text 988\nPFLAG has support groups for families."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "What questions do you still have?\nHow can we make home a place\nwhere we can talk about anything?\nParents: say you love them,\nwhoever they are."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "AAP (HealthyChildren.org):\nSex, Gender Identity & Puberty;\nComing Out: Information for Parents\nNemours KidsHealth: Sexual Orientation\nCDC: Health Disparities Among LGBTQ Youth\nThe Trevor Project: Get Help"
+    }
+  ]
+}

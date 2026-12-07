@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "ls1012-1-money",
+  "title": "Money: budgets, interest and ads",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Money: budgets, interest and ads",
+      "body": "How to plan money, how interest works,\nand how ads try to get yours."
+    },
+    {
+      "type": "image",
+      "title": "Save, spend, share",
+      "src": "media/save-spend-share.svg",
+      "alt": "Three jars labelled Save for a goal, Spend on choices now, Share give to a cause",
+      "caption": "Splitting money three ways is a simple start.\nSaving is for a goal you pick."
+    },
+    {
+      "type": "image",
+      "title": "A simple budget",
+      "src": "media/budget-bars.svg",
+      "alt": "Bars showing a ten dollar allowance split into save four, spend four, share two",
+      "caption": "A budget is a plan for your money.\nWrite it down or keep it in labelled jars."
+    },
+    {
+      "type": "text",
+      "title": "Spending is a trade-off",
+      "body": "Your money is limited.\nChoosing one thing means not choosing another.\nWaiting can get you a bigger goal.\nAllowance is each family's own choice."
+    },
+    {
+      "type": "image",
+      "title": "What is interest?",
+      "src": "media/interest.svg",
+      "alt": "Three boxes: one thousand dollars, then 1,050 dollars after year one, then 1,102 dollars 50 after year two",
+      "caption": "Compound interest means you earn interest\non your savings and on interest already earned."
+    },
+    {
+      "type": "text",
+      "title": "Interest works both ways",
+      "body": "Savings can earn interest for you.\nBorrowing usually costs interest.\nThat means paying back more than you borrowed.\nAsk how much before you borrow."
+    },
+    {
+      "type": "image",
+      "title": "Ads want your money",
+      "src": "media/ads.svg",
+      "alt": "Three boxes: ads while browsing the app store, downloading the game, and playing inside the game",
+      "caption": "Ads are in the store, the download and the game.\nSome ads can lead to a purchase."
+    },
+    {
+      "type": "text",
+      "title": "In-app purchases",
+      "body": "In-game items can cost real money.\nAsk a grown-up before you buy anything.\nParents can turn purchases off\nor require a password for each one."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Try a three-jar budget with a real goal.\n• Ask: what would you give up to buy that?\n• Check parental controls on every device.\n• Talk about game currency being real money."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "AAP HealthyChildren.org: Kids & Money: Help Your Child Learn Good Financial Habits\nCFPB: What is compound interest?\nFTC Consumer Advice: What to know about kids, video games, ads and unexpected payments\nCFPB: What is the difference between a loan interest rate and the APR?"
+    }
+  ]
+}

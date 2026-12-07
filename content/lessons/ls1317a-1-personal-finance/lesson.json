@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "ls1317a-1-personal-finance",
+  "title": "Money basics for real life",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Money basics for real life",
+      "body": "Paychecks, taxes, bank accounts, credit and loans.\nThe basics you will need soon."
+    },
+    {
+      "type": "image",
+      "title": "Gross pay and take-home pay",
+      "src": "media/paycheck.svg",
+      "alt": "Four boxes: gross pay, then taxes taken out, then FICA, then take-home pay",
+      "caption": "Your employer takes taxes out before you are paid.\nTake-home pay is smaller than gross pay."
+    },
+    {
+      "type": "text",
+      "title": "What gets taken out",
+      "body": "Federal income tax is withheld from each paycheck.\nSocial Security: 6.2% of your pay.\nMedicare: 1.45% of your pay.\nMany states also take out state income tax (varies by state)."
+    },
+    {
+      "type": "text",
+      "title": "The W-2 form",
+      "body": "After the year ends, your employer sends you a W-2.\nIt lists your wages and taxes withheld. Have it to file.\nYour W-4 form tells your employer how much tax to hold back.\nEarned little? Filing may still get withheld tax back."
+    },
+    {
+      "type": "image",
+      "title": "Checking and savings",
+      "src": "media/accounts.svg",
+      "alt": "Two cards: checking for everyday spending, savings for money you set aside",
+      "caption": "Checking: for paying and spending.\nSavings: for money you are not using yet."
+    },
+    {
+      "type": "text",
+      "title": "Keep your money protected and fee-free",
+      "body": "FDIC insurance covers deposits at an insured bank.\nStandard coverage: at least $250,000 per bank.\nAsk about monthly fees and overdraft fees.\nOverdraft: spending more than you have."
+    },
+    {
+      "type": "image",
+      "title": "What is a credit score?",
+      "src": "media/score.svg",
+      "alt": "A scale from 300 to 850 with colored bands from poor to great",
+      "caption": "A score predicts how likely you are to repay on time.\nLenders, landlords and insurers may look at it."
+    },
+    {
+      "type": "text",
+      "title": "How to build good credit",
+      "body": "Pay every bill on time. This matters most.\nKeep balances low, under about 30% of your limit.\nApply only for credit you need.\nCheck your reports free at AnnualCreditReport.com.\nNew to credit? A secured card or credit-builder loan can help."
+    },
+    {
+      "type": "image",
+      "title": "How a credit card works",
+      "src": "media/card.svg",
+      "alt": "Swipe, then bill, then pay in full for no interest or pay the minimum and owe interest",
+      "caption": "Pay the full balance by the due date: usually no interest.\nPay only the minimum: you owe interest on the rest."
+    },
+    {
+      "type": "image",
+      "title": "Student loans",
+      "src": "media/loans.svg",
+      "alt": "Two cards comparing federal and private student loans",
+      "caption": "A loan is money you must pay back, with interest.\nFederal loans have fixed rates and more repayment options.\nBorrow only what you need."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Show a real paycheck stub and walk through each line.\n• Ask: what would a card with a $500 limit teach you?\n• Compare loan costs together before any big decision.\n• Open a teen checking or savings account together."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CFPB: What is a credit score? / How do I get and keep a good credit score? / What is a credit report?\nCFPB: Federal vs. private student loans; Bank accounts\nIRS: Forms W-2 and W-4; Topic 751; Missing Your W-2; Check if you need to file\nFTC: Using Credit Cards and Disputing Charges\nFDIC: Deposit Insurance"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ls79-2-online-safety",
+  "title": "Staying safe online",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Staying safe online",
+      "body": "How to keep yourself safe on games, apps and the web.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Keep it private",
+      "body": "Never share your address, phone number or school.\nDo not post or trade personal pictures or videos.\nAsk a grown-up before you share anything."
+    },
+    {
+      "type": "image",
+      "title": "Do not share",
+      "src": "media/private-info.svg",
+      "alt": "Four cards with a no sign: address, phone number, school name, passwords",
+      "caption": "These stay private online.\nYour grown-up can help you decide what is OK."
+    },
+    {
+      "type": "text",
+      "title": "Passwords",
+      "body": "A password keeps your account safe.\nKeep it secret.\nDo not share it, even with a best friend.\nOnly your grown-up should know it too."
+    },
+    {
+      "type": "text",
+      "title": "People online",
+      "body": "People online are not always who they say.\nA profile can be fake.\nNever meet an online friend unless a parent says yes and comes too."
+    },
+    {
+      "type": "image",
+      "title": "Warning signs",
+      "src": "media/stranger.svg",
+      "alt": "A grey profile picture with a question mark and a list of warning signs",
+      "caption": "Few photos. Asking for private info too soon.\nGifts, or asking you to chat somewhere else.\nTell a grown-up if you notice these."
+    },
+    {
+      "type": "text",
+      "title": "Mean or scary messages",
+      "body": "Do not answer a mean or scary message.\nSave it. Do not delete it.\nTell a parent or a grown-up you trust.\nIt is not your fault."
+    },
+    {
+      "type": "image",
+      "title": "Stop. Save. Tell.",
+      "src": "media/stop-save-tell.svg",
+      "alt": "Three circles: Stop, Save, Tell",
+      "caption": "Stop replying. Save the messages.\nTell a grown-up you trust.\nIf someone is in danger, call 911."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Set family rules for apps, games and chat, and keep devices in shared spaces.\n• Say often: \"You will not be in trouble for telling me.\"\n• Keep accounts private and turn off location sharing when you can.\n• Report to the platform; sextortion or threats can go to NCMEC CyberTipline (report.cybertip.org)."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Nemours KidsHealth: Internet Safety for Kids & Teens\nDepartment of Homeland Security Know2Protect: K2P Kids & Teens"
+    }
+  ]
+}

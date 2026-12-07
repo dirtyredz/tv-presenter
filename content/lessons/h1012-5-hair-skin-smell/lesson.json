@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "h1012-5-hair-skin-smell",
+  "title": "Hair, skin, sweat and smell",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Hair, skin, sweat and smell",
+      "body": "Best watched with a grown-up.\nHow to look after\nyour changing body."
+    },
+    {
+      "type": "image",
+      "title": "Why do we smell?",
+      "src": "media/why-smell.svg",
+      "alt": "More sweat plus germs on skin equals body odour",
+      "caption": "In puberty, sweat glands get busier.\nGerms on the skin feed on it and make the smell."
+    },
+    {
+      "type": "image",
+      "title": "A daily routine",
+      "src": "media/routine.svg",
+      "alt": "Four tiles: wash with soap and water, deodorant or antiperspirant, clean clothes and underwear, fresh socks",
+      "caption": "Shower every day or every other day.\nWash armpits, feet and groin."
+    },
+    {
+      "type": "text",
+      "title": "Deodorant or antiperspirant?",
+      "body": "Deodorant covers up smell.\nAntiperspirant makes you sweat less.\nBody spray alone does not stop smell.\nChange clothes after sports."
+    },
+    {
+      "type": "text",
+      "title": "Why spots happen",
+      "body": "Puberty hormones make skin oilier.\nOil and dead skin can block pores.\nGerms make them red and sore.\nThis is called acne. It is very common."
+    },
+    {
+      "type": "image",
+      "title": "Caring for your skin",
+      "src": "media/acne-care.svg",
+      "alt": "Four tiles: gentle wash twice a day, don't pick or squeeze, oil-free products, see a doctor for bad spots",
+      "caption": "Picking can leave scars. Benzoyl peroxide\nor salicylic acid can help. Ask a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "New hair",
+      "body": "Hair grows under the arms,\non the legs and around the genitals.\nSome people grow hair on the face.\nShaving is your choice."
+    },
+    {
+      "type": "image",
+      "title": "If you shave",
+      "src": "media/shaving.svg",
+      "alt": "Four tiles: ask a grown-up to show you, clean sharp razor, shaving gel or cream, shave the way hair grows",
+      "caption": "Use a sharp blade and change it often.\nGo slowly."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: shop for deodorant together.\nShow them how to shave, if they want to.\nAcne is not about being dirty.\nIf acne gets them down, see a doctor."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "AAP HealthyChildren.org: Body Odor in Kids & Teens\nKidsHealth (Nemours): Hygiene Basics;\nWhat Can I Do About Acne?; Shaving\nNHS: Acne\nAAD: How to shave"
+    }
+  ]
+}

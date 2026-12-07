@@ -1,0 +1,31 @@
+# tv-presenter static host on ANU. Rendered by scripts/hosting/deploy.ps1; __TOKENS__ are replaced.
+{
+	admin off
+	auto_https off
+	persist_config off
+	storage file_system __ROOT__/data
+	log {
+		output file __ROOT__/logs/caddy.log {
+			roll_size 5MiB
+			roll_keep 3
+		}
+	}
+}
+
+http://:__PORT__ {
+	bind __BIND__
+	root * __ROOT__/site
+	header -Server
+	header X-Robots-Tag "noindex, nofollow"
+	# Lesson JSON and app code revalidate on every load (ETag), so a deploy shows up without reinstalling.
+	@revalidate path / *.json *.html *.js *.mjs *.css
+	header @revalidate Cache-Control "no-cache"
+	file_server
+	# Access log: beacon.gif requests carry the TV's real viewport/fit facts plus its User-Agent.
+	log {
+		output file __ROOT__/logs/access.log {
+			roll_size 5MiB
+			roll_keep 2
+		}
+	}
+}

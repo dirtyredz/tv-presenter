@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ls1012-1-money",
+    "title": "Money: budgets, interest and ads",
+    "ages": "10-12",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1012-2-media-literacy",
+    "title": "Media literacy: what is real online?",
+    "ages": "10-12",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1012-3-social-media-phones",
+    "title": "Social media and phones",
+    "ages": "10-12",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1012-4-mental-health",
+    "title": "Stress, worry, sleep and getting help",
+    "ages": "10-12",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1012-5-cooking-laundry",
+    "title": "Cooking, recipes and laundry",
+    "ages": "10-12",
+    "cover": "media/cover.svg"
+  }
+]

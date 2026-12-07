@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "h1317-6-stis",
+  "title": "STIs: protection and testing",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "STIs",
+      "body": "Sexually transmitted infections:\nhow they spread, how to protect yourself,\nand why testing matters.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "text",
+      "title": "How STIs spread",
+      "body": "STIs pass between people during\nvaginal, anal or oral sex.\nHerpes and HPV can also spread by\nskin-to-skin contact.\nHIV and hepatitis B can also spread\nthrough blood."
+    },
+    {
+      "type": "text",
+      "title": "Many have no symptoms",
+      "body": "Chlamydia and gonorrhea often have\nno symptoms, but can still cause\nserious health problems.\nAbout 7 in 10 people with trichomoniasis\nhave no symptoms.\nThe only way to know is to get tested."
+    },
+    {
+      "type": "image",
+      "title": "Cured or managed",
+      "src": "media/cure-vs-treat.svg",
+      "alt": "Two panels: chlamydia, gonorrhea, syphilis and trichomoniasis can be cured; herpes, HIV and HPV are viruses with no cure that can be managed",
+      "caption": "Treatment can't undo damage already done,\nso test and treat early."
+    },
+    {
+      "type": "image",
+      "title": "Ways to protect yourself",
+      "src": "media/protection.svg",
+      "alt": "Eight ticks: condoms every time, HPV vaccine, hepatitis B vaccine, regular testing, share test results, treat partners at the same time, PrEP for HIV, talk to a doctor",
+      "caption": "Condoms lower the risk but are not perfect."
+    },
+    {
+      "type": "text",
+      "title": "Vaccines protect you",
+      "body": "HPV vaccine: recommended at 11 to 12.\nAnyone who missed it can still get it\nup to age 26.\nHepatitis B vaccine: recommended\nfor all children and teens.\nAsk a doctor if you are up to date."
+    },
+    {
+      "type": "text",
+      "title": "Getting tested",
+      "body": "CDC: everyone aged 13 to 64 should be\ntested for HIV at least once.\nSexually active females under 25:\nchlamydia and gonorrhea tests every year.\nAsk a doctor or clinic which tests\nare right for you."
+    },
+    {
+      "type": "text",
+      "title": "If a test is positive",
+      "body": "Take all of the treatment.\nPartners need testing and treatment too.\nNo sex until everyone has finished.\nYou may need a retest later.\nHaving an STI is a health issue,\nnot something to be ashamed of."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Did anything surprise you?\nWhere could you get tested near us?\nParents: check vaccine records together\nand offer to help book a visit."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: About STIs; How to Prevent STIs;\nchlamydia, gonorrhea, syphilis,\ntrichomoniasis, herpes, HPV, HIV,\nhepatitis B and PrEP pages;\nSTI Treatment Guidelines: Adolescents\nNHS: Sexually transmitted infections"
+    }
+  ]
+}

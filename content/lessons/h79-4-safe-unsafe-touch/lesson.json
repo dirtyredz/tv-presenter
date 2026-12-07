@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "h79-4-safe-unsafe-touch",
+  "title": "Safe touch and unsafe touch",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Safe touch and unsafe touch",
+      "body": "Learning about touch helps keep you safe.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Safe touch",
+      "body": "Safe touches feel kind and OK.\nA high five, holding hands, a hug you want."
+    },
+    {
+      "type": "image",
+      "title": "How does it feel?",
+      "src": "media/touch-feelings.svg",
+      "alt": "Left: a happy face labelled safe touch. Right: a worried face labelled unsafe touch",
+      "caption": "Unsafe touch is touch you do not like, that hurts,\nor that makes you feel scared, confused or \"uh-oh\" inside."
+    },
+    {
+      "type": "image",
+      "title": "The private parts rule",
+      "src": "media/private-rule.svg",
+      "alt": "A shield saying My private parts are mine, with two children holding up a hand",
+      "caption": "No one should look at or touch your private parts,\nor ask you to touch theirs,\nnot even a friend or someone in your family."
+    },
+    {
+      "type": "text",
+      "title": "Health and care",
+      "body": "A doctor or nurse may need to look at your private parts\nduring a check-up, to make sure you are healthy.\nA parent or grown-up you trust can stay with you.\nA parent may check if your private parts hurt or itch."
+    },
+    {
+      "type": "image",
+      "title": "Surprises and secrets",
+      "src": "media/surprise-secret.svg",
+      "alt": "Left: a present labelled surprise, fun and told soon. Right: a crossed-out worried face labelled secret about touch, never keep it",
+      "caption": "A surprise is fun and gets told soon, like a birthday present.\nNever keep a secret about touch. Always tell."
+    },
+    {
+      "type": "image",
+      "title": "No, Go, Tell",
+      "src": "media/no-go-tell.svg",
+      "alt": "Three circles: No, Go, Tell",
+      "caption": "Say NO. Get away. Tell a grown-up you trust."
+    },
+    {
+      "type": "image",
+      "title": "It is never your fault",
+      "src": "media/not-your-fault.svg",
+      "alt": "A red heart that says Not your fault",
+      "caption": "If someone touches you in an unsafe way, it is not your fault,\neven if you did not say no, even if it happened a long time ago.\nYou will not be in trouble for telling."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "Tell a parent, a teacher or another grown-up you trust.\nIf they do not help, tell someone else.\nKeep telling until someone helps."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Use the real names of body parts and the words safe and unsafe.\n• Explain surprises (told soon) versus secrets (never about touch).\n• Say it often: \"You will never be in trouble for telling me.\"\n• The rule is about anyone: most children who are harmed know the person."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "American Academy of Pediatrics: 10 Tips for Parents to Teach Children about Body Safety and Boundaries\nAAP HealthyChildren.org: Preventing Child Sexual Abuse: What Parents Need to Know\nNemours KidsHealth: Teaching Kids About Their Bodies; Child Abuse\nAACAP: Responding To Child Sexual Abuse\nNationwide Children's Hospital: Genital Exam - Male (Pre- or Early Puberty)"
+    }
+  ]
+}

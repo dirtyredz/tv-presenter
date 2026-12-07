@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "h1317-10-mind-body",
+  "title": "Looking after your mind and body",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Looking after your mind and body",
+      "body": "Sleep, activity, body image, eating,\nmental health, and how to get care.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "text",
+      "title": "Sleep and activity",
+      "body": "Teens need 8 to 10 hours of sleep a day.\nAim for 60 minutes or more\nof activity every day.\nOn at least 3 days, include things\nthat build muscle and bone,\nlike push-ups, running or jumping."
+    },
+    {
+      "type": "text",
+      "title": "Body image",
+      "body": "Bodies change at different times:\nearlier or later than friends is normal.\nPhotos online are often edited\nor filtered.\nBefore comparing yourself,\nask how the image was made."
+    },
+    {
+      "type": "image",
+      "title": "Signs of an eating disorder",
+      "src": "media/eating-signs.svg",
+      "alt": "Six signs: worrying a lot about weight, eating very little, skipping meals, making yourself sick, exercising too much, hiding or lying about eating",
+      "caption": "Anyone can get an eating disorder.\nWith treatment, most people recover."
+    },
+    {
+      "type": "image",
+      "title": "Mental health warning signs",
+      "src": "media/mood-signs.svg",
+      "alt": "Six signs: losing interest in things, spending more time alone, sleeping too much or too little, dieting or exercising too much, hurting yourself, thoughts of suicide",
+      "caption": "If you notice these in yourself or a friend,\ntalk to a trusted adult or doctor soon."
+    },
+    {
+      "type": "text",
+      "title": "Help right now",
+      "body": "Call or text 988, any time (US),\nor chat at 988lifeline.org.\nIt is free and confidential.\nUK: Childline 0800 1111\nIn danger right now: call 911 (UK 999)"
+    },
+    {
+      "type": "text",
+      "title": "Time alone with your doctor",
+      "body": "You can ask for time alone\nwith your doctor at most visits.\nWhat you say is kept private.\nThe exception: if your safety\nor someone else's is at risk.\nAsk what stays private where you live."
+    },
+    {
+      "type": "text",
+      "title": "Finding a doctor or clinic",
+      "body": "Ask a parent or trusted adult.\nYour pediatrician or school nurse.\nUS community health centers:\nfindahealthcenter.hrsa.gov\nYou can call ahead and ask\nto talk to the doctor alone."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Which of these do you find hardest:\nsleep, activity, food or feelings?\nParents: ask how they are really doing,\nand listen without fixing straight away."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: About Sleep; Child Activity\nNHS: Eating disorders; NEDA: Warning signs\nNIMH: Children and Mental Health\nAAP: Privacy in Health Care; Curated images\nKidsHealth: Puberty Basics; Doctor alone\n988 Lifeline; HRSA: Find a Health Center"
+    }
+  ]
+}

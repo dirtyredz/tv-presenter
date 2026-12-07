@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "id": "alphabet",
+  "title": "The Alphabet",
+  "ages": "4-6",
+  "slides": [
+    {
+      "type": "text",
+      "title": "The Alphabet",
+      "body": "There are 26 letters.\nLet's say them together!"
+    },
+    {
+      "type": "image",
+      "title": "A a",
+      "src": "media/a.svg",
+      "alt": "A big red apple with a green leaf",
+      "caption": "A is for Apple.\nAn apple starts with A!"
+    },
+    {
+      "type": "image",
+      "title": "B b",
+      "src": "media/b.svg",
+      "alt": "A red and blue beach ball",
+      "caption": "B is for Ball.\nA ball starts with B!"
+    },
+    {
+      "type": "image",
+      "title": "C c",
+      "src": "media/c.svg",
+      "alt": "A friendly gray cat face",
+      "caption": "C is for Cat.\nA cat starts with C!"
+    },
+    {
+      "type": "image",
+      "title": "D d",
+      "src": "media/d.svg",
+      "alt": "A happy brown dog with floppy ears",
+      "caption": "D is for Dog.\nA dog starts with D!"
+    },
+    {
+      "type": "image",
+      "title": "E e",
+      "src": "media/e.svg",
+      "alt": "A speckled egg",
+      "caption": "E is for Egg.\nAn egg starts with E!"
+    },
+    {
+      "type": "image",
+      "title": "F f",
+      "src": "media/f.svg",
+      "alt": "An orange fish swimming",
+      "caption": "F is for Fish.\nA fish starts with F!"
+    },
+    {
+      "type": "image",
+      "title": "G g",
+      "src": "media/g.svg",
+      "alt": "A bunch of purple grapes",
+      "caption": "G is for Grapes.\nA grapes starts with G!"
+    },
+    {
+      "type": "image",
+      "title": "H h",
+      "src": "media/h.svg",
+      "alt": "A tall blue hat with a yellow band",
+      "caption": "H is for Hat.\nA hat starts with H!"
+    },
+    {
+      "type": "image",
+      "title": "I i",
+      "src": "media/i.svg",
+      "alt": "A white igloo made of ice blocks",
+      "caption": "I is for Igloo.\nAn igloo starts with I!"
+    },
+    {
+      "type": "image",
+      "title": "J j",
+      "src": "media/j.svg",
+      "alt": "A jar full of red jam",
+      "caption": "J is for Jar.\nA jar starts with J!"
+    },
+    {
+      "type": "image",
+      "title": "K k",
+      "src": "media/k.svg",
+      "alt": "A diamond kite with a long tail",
+      "caption": "K is for Kite.\nA kite starts with K!"
+    },
+    {
+      "type": "image",
+      "title": "L l",
+      "src": "media/l.svg",
+      "alt": "A lion with a big golden mane",
+      "caption": "L is for Lion.\nA lion starts with L!"
+    },
+    {
+      "type": "image",
+      "title": "M m",
+      "src": "media/m.svg",
+      "alt": "A yellow crescent moon with stars",
+      "caption": "M is for Moon.\nA moon starts with M!"
+    },
+    {
+      "type": "image",
+      "title": "N n",
+      "src": "media/n.svg",
+      "alt": "A nest of twigs with three eggs",
+      "caption": "N is for Nest.\nA nest starts with N!"
+    },
+    {
+      "type": "image",
+      "title": "O o",
+      "src": "media/o.svg",
+      "alt": "A round orange with a leaf",
+      "caption": "O is for Orange.\nAn orange starts with O!"
+    },
+    {
+      "type": "image",
+      "title": "P p",
+      "src": "media/p.svg",
+      "alt": "A pink pig with a round snout",
+      "caption": "P is for Pig.\nA pig starts with P!"
+    },
+    {
+      "type": "image",
+      "title": "Q q",
+      "src": "media/q.svg",
+      "alt": "A golden queen crown with jewels",
+      "caption": "Q is for Queen.\nA queen starts with Q!"
+    },
+    {
+      "type": "image",
+      "title": "R r",
+      "src": "media/r.svg",
+      "alt": "A rainbow with seven colors",
+      "caption": "R is for Rainbow.\nA rainbow starts with R!"
+    },
+    {
+      "type": "image",
+      "title": "S s",
+      "src": "media/s.svg",
+      "alt": "A smiling yellow sun",
+      "caption": "S is for Sun.\nA sun starts with S!"
+    },
+    {
+      "type": "image",
+      "title": "T t",
+      "src": "media/t.svg",
+      "alt": "A big green tree with a brown trunk",
+      "caption": "T is for Tree.\nA tree starts with T!"
+    },
+    {
+      "type": "image",
+      "title": "U u",
+      "src": "media/u.svg",
+      "alt": "A red and yellow umbrella",
+      "caption": "U is for Umbrella.\nAn umbrella starts with U!"
+    },
+    {
+      "type": "image",
+      "title": "V v",
+      "src": "media/v.svg",
+      "alt": "A small blue delivery van",
+      "caption": "V is for Van.\nA van starts with V!"
+    },
+    {
+      "type": "image",
+      "title": "W w",
+      "src": "media/w.svg",
+      "alt": "A blue whale spouting water",
+      "caption": "W is for Whale.\nA whale starts with W!"
+    },
+    {
+      "type": "image",
+      "title": "X x",
+      "src": "media/x.svg",
+      "alt": "A rainbow xylophone with two mallets",
+      "caption": "X is for Xylophone.\nA xylophone starts with X!"
+    },
+    {
+      "type": "image",
+      "title": "Y y",
+      "src": "media/y.svg",
+      "alt": "A red yo-yo on a string",
+      "caption": "Y is for Yo-yo.\nA yo-yo starts with Y!"
+    },
+    {
+      "type": "image",
+      "title": "Z z",
+      "src": "media/z.svg",
+      "alt": "A black and white striped zebra face",
+      "caption": "Z is for Zebra.\nA zebra starts with Z!"
+    }
+  ]
+}

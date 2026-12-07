@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "h79-5-trusted-adults",
+  "title": "Who are my trusted adults?",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Who are my trusted adults?",
+      "body": "Grown-ups you can go to for help.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "What is a trusted adult?",
+      "body": "A trusted adult is a grown-up\nwho keeps you safe, listens to you and helps you."
+    },
+    {
+      "type": "image",
+      "title": "My circles of trust",
+      "src": "media/circles-of-trust.svg",
+      "alt": "Circles with me in the middle, family at home around me, then teachers, coaches, grandparents and doctors",
+      "caption": "You are in the middle. Around you is family at home.\nThen other grown-ups who help: a teacher, a coach,\na grandparent, the school nurse, a doctor."
+    },
+    {
+      "type": "image",
+      "title": "My helping hand",
+      "src": "media/helping-hand.svg",
+      "alt": "A hand with five numbered fingers",
+      "caption": "Trace around your hand. On each finger,\nwrite one trusted grown-up. Try for 3 to 5 names,\nand include someone who does not live in your home."
+    },
+    {
+      "type": "text",
+      "title": "When should I tell?",
+      "body": "Tell a trusted adult when you feel unsafe, worried or confused,\nwhen someone hurts you,\nor when someone asks you to keep a secret about touch."
+    },
+    {
+      "type": "text",
+      "title": "How do I say it?",
+      "body": "Find the grown-up and say:\n\"I need to tell you something important.\"\nThen say what happened, using real words."
+    },
+    {
+      "type": "image",
+      "title": "Keep telling",
+      "src": "media/keep-telling.svg",
+      "alt": "A child talks to a busy grown-up, then goes to another grown-up who is listening",
+      "caption": "If the first grown-up is busy or does not help,\ntell another one. Keep telling until someone helps."
+    },
+    {
+      "type": "text",
+      "title": "Telling is brave",
+      "body": "Telling about something unsafe is not tattling.\nIt is brave, and it is the right thing to do."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "Your trusted adults.\nIn the USA you can also call or text Childhelp,\nday or night: 1-800-422-4453.\nIn an emergency, call 911."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Make the helping hand together and keep it somewhere your child can see.\n• Include at least one trusted adult outside your home.\n• Practise the words: \"I need to tell you something important.\"\n• When your child tells you something, stay calm, listen and thank them."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "American Academy of Pediatrics: 10 Tips for Parents to Teach Children about Body Safety and Boundaries\nNemours KidsHealth: Child Abuse\nChildhelp National Child Abuse Hotline\nAACAP: Responding To Child Sexual Abuse"
+    }
+  ]
+}

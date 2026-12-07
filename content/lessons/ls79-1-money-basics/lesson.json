@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ls79-1-money-basics",
+  "title": "Money basics",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Money basics",
+      "body": "Coins, needs and wants, and saving.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Coins",
+      "body": "A penny is worth 1 cent. (It is no longer made.)\nA nickel is worth 5 cents.\nA dime is worth 10 cents.\nA quarter is worth 25 cents.\n100 cents make 1 dollar."
+    },
+    {
+      "type": "image",
+      "title": "Which is worth more?",
+      "src": "media/coins.svg",
+      "alt": "Four coins in order: penny 1 cent, nickel 5 cents, dime 10 cents, quarter 25 cents",
+      "caption": "The dime is small, but it is worth more than a nickel.\nThe size of a coin does not tell its value."
+    },
+    {
+      "type": "text",
+      "title": "Needs and wants",
+      "body": "A need is something you must have.\nA want is nice to have, but you can live without it.\nThink first: is this a need or a want?"
+    },
+    {
+      "type": "image",
+      "title": "Need or want?",
+      "src": "media/needs-wants.svg",
+      "alt": "Two columns. Needs: food, a home, clothes, medicine. Wants: toys, treats, video games, a new gadget",
+      "caption": "Needs come first.\nWants are fine too. They can wait while you save."
+    },
+    {
+      "type": "text",
+      "title": "Saving",
+      "body": "Saving means keeping money for later.\nIt helps you buy something big one day.\nA good habit: save a dime out of every dollar."
+    },
+    {
+      "type": "image",
+      "title": "Save a dime",
+      "src": "media/save-dime.svg",
+      "alt": "A dollar shown as ten dimes, with the first dime marked save",
+      "caption": "Save 1 dime of every dollar you get.\nSet a goal, and watch your savings grow."
+    },
+    {
+      "type": "text",
+      "title": "Banks",
+      "body": "A bank is a safe place to keep savings.\nA savings account can add a little extra money, called interest.\nGrown-ups open the account with you."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask: \"Is this a need or a want?\" when you shop together.\n• Try the save-a-dime habit; talk about how they plan to use their money.\n• Parent matching (\"I add 25 cents for each dollar you save\") can motivate saving.\n• Let a young child make a small spending choice and live with it."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Consumer Financial Protection Bureau: School-age children and saving; School-age children and earning; Money milestones for school-age children and preteens\nU.S. Mint Coin Classroom: What Coins Are Made Of; U.S. Mint Kids: Penny, Nickel, Dime, Quarter\nSesame Workshop: Need It or Want It?"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ls1317b-1-substances",
+    "title": "Alcohol, vaping, cannabis and fentanyl: the facts",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1317b-2-legal-basics",
+    "title": "Legal basics: rights, contracts and renting",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1317b-3-mental-health",
+    "title": "Mental health: depression, self-harm and helping a friend",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1317b-4-home-car-maintenance",
+    "title": "Household and car maintenance basics",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  }
+]

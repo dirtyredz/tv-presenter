@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#f1faee"/>
+<g font-family="Arial, sans-serif" fill="#2b2d42">
+<g transform="translate(120,60)">
+<circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="38" font-size="44" font-weight="700">Freely given</text>
+<text x="100" y="82" font-size="34">No pressure, guilt or threats</text>
+</g>
+<g transform="translate(920,60)">
+<circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="38" font-size="44" font-weight="700">Enthusiastic</text>
+<text x="100" y="82" font-size="34">Everyone really wants to</text>
+</g>
+<g transform="translate(120,250)">
+<circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="38" font-size="44" font-weight="700">Ongoing</text>
+<text x="100" y="82" font-size="34">Before and during, every time</text>
+</g>
+<g transform="translate(920,250)">
+<circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="38" font-size="44" font-weight="700">Reversible</text>
+<text x="100" y="82" font-size="34">Anyone can say no at any time</text>
+</g>
+<g transform="translate(120,440)">
+<circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="38" font-size="44" font-weight="700">Informed</text>
+<text x="100" y="82" font-size="34">Everyone knows what is happening</text>
+</g>
+<g transform="translate(920,440)">
+<circle cx="40" cy="40" r="36" fill="#2a9d8f"/><path d="M22,40 L36,54 L60,26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="38" font-size="44" font-weight="700">Specific</text>
+<text x="100" y="82" font-size="34">Yes to one thing is not yes to all</text>
+</g>
+</g>
+</svg>

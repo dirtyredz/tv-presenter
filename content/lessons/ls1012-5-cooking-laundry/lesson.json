@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "ls1012-5-cooking-laundry",
+  "title": "Cooking, recipes and laundry",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Cooking, recipes and laundry",
+      "body": "The basics for making simple food\nand washing your clothes safely."
+    },
+    {
+      "type": "image",
+      "title": "Ask a grown-up first",
+      "src": "media/adult-first.svg",
+      "alt": "Three boxes for knives, stove and oven, and blenders, each saying ask a grown-up first",
+      "caption": "If a recipe uses knives, the stove or appliances,\nhave an adult with you."
+    },
+    {
+      "type": "text",
+      "title": "Kitchen safety",
+      "body": "Use oven mitts or pot holders for hot pans.\nKeep dish towels away from the stove.\nTurn pot handles toward the back.\nCut away from your body.\nTie back long hair; roll up long sleeves."
+    },
+    {
+      "type": "image",
+      "title": "How to read a recipe",
+      "src": "media/recipe-steps.svg",
+      "alt": "Four steps: read all of it, gather ingredients and tools, ask which steps need an adult, follow the steps in order",
+      "caption": "Read it all first, so there are no surprises."
+    },
+    {
+      "type": "image",
+      "title": "Clean hands",
+      "src": "media/hand-wash.svg",
+      "alt": "Five steps: wet, soap, scrub for 20 seconds, rinse, dry",
+      "caption": "Wash before you cook.\nWash again after touching raw meat, poultry, eggs or fish."
+    },
+    {
+      "type": "image",
+      "title": "Laundry: read the label",
+      "src": "media/care-label.svg",
+      "alt": "A clothing care label with washing, drying and do not iron lines",
+      "caption": "Every garment label shows how to wash or dry-clean it.\nFollow it, and watch for the \"Do not\" warnings."
+    },
+    {
+      "type": "text",
+      "title": "Laundry steps",
+      "body": "Check the label before you wash.\nAsk an adult how your machine works.\nUse the amount of detergent on the bottle.\nHang up or fold when dry."
+    },
+    {
+      "type": "text",
+      "title": "Detergent safety",
+      "body": "Laundry packets look like candy but are very strong.\nStore all detergent up high and closed.\nHandle packets with dry hands.\nSwallowed? Call Poison Help: 1-800-222-1222."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Cook one simple recipe together this week.\n• Agree which tasks they do alone and which with you.\n• Do a load of laundry side by side.\n• Put Poison Help (1-800-222-1222) on the fridge."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Nemours KidsHealth: Cooking With Kids\nNationwide Children's: Cooking Safety | Clemson Extension: Kids in the Kitchen | Texas A&M AgriLife: Stove and Oven Safety | Children's Health: Kitchen Safety Tips for Kids\nUSDA FoodSafety.gov: 4 Steps to Food Safety | CDC: About Handwashing\nFTC: Care Labeling Rule (16 CFR Part 423)\nNationwide Children's and America's Poison Centers: Laundry Detergent Packets"
+    }
+  ]
+}

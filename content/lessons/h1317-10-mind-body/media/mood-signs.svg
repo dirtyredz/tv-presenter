@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 500" width="1680" height="500">
+<rect width="1680" height="500" rx="32" fill="#eef8ef"/>
+<g font-family="Arial, sans-serif" fill="#2b2d42">
+<g transform="translate(80,70)"><circle cx="40" cy="40" r="36" fill="#4a5aa8"/><circle cx="40" cy="40" r="12" fill="#fff"/><text x="100" y="54" font-size="38" font-weight="700">Losing interest in things</text></g>
+<g transform="translate(80,210)"><circle cx="40" cy="40" r="36" fill="#4a5aa8"/><circle cx="40" cy="40" r="12" fill="#fff"/><text x="100" y="54" font-size="38" font-weight="700">Spending more time alone</text></g>
+<g transform="translate(80,350)"><circle cx="40" cy="40" r="36" fill="#4a5aa8"/><circle cx="40" cy="40" r="12" fill="#fff"/><text x="100" y="54" font-size="38" font-weight="700">Sleeping too much or too little</text></g>
+<g transform="translate(870,70)"><circle cx="40" cy="40" r="36" fill="#4a5aa8"/><circle cx="40" cy="40" r="12" fill="#fff"/><text x="100" y="54" font-size="38" font-weight="700">Dieting or exercising too much</text></g>
+<g transform="translate(870,210)"><circle cx="40" cy="40" r="36" fill="#4a5aa8"/><circle cx="40" cy="40" r="12" fill="#fff"/><text x="100" y="54" font-size="38" font-weight="700">Hurting yourself</text></g>
+<g transform="translate(870,350)"><circle cx="40" cy="40" r="36" fill="#4a5aa8"/><circle cx="40" cy="40" r="12" fill="#fff"/><text x="100" y="54" font-size="38" font-weight="700">Thoughts of suicide</text></g>
+</g>
+</svg>

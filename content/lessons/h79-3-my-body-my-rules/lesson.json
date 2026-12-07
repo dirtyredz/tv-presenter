@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "h79-3-my-body-my-rules",
+  "title": "My body belongs to me",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "My body belongs to me",
+      "body": "You are the boss of your body.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Your body is yours",
+      "body": "Your body belongs to you.\nYou get to say who touches it, and how."
+    },
+    {
+      "type": "image",
+      "title": "How do you want to say hello?",
+      "src": "media/choices.svg",
+      "alt": "Four children showing a hug, a high five, a wave and a smile",
+      "caption": "When you say hello or goodbye, you can choose:\na hug, a high five, a wave or a smile."
+    },
+    {
+      "type": "image",
+      "title": "You can say no",
+      "src": "media/say-no.svg",
+      "alt": "A child holding up a hand and saying No, thank you",
+      "caption": "You can say no to a hug or a kiss,\neven from family, even from Grandma or Grandpa."
+    },
+    {
+      "type": "text",
+      "title": "Stop means stop",
+      "body": "Tickling and play-fighting are only fun if everyone wants to play.\nWhen you say \"Stop!\", the game should stop."
+    },
+    {
+      "type": "image",
+      "title": "Ask first",
+      "src": "media/ask-first.svg",
+      "alt": "One child asks Can I have a hug, the other says No thanks, High five?",
+      "caption": "Other people should ask before they hug or touch you.\nYou ask before you touch them, too."
+    },
+    {
+      "type": "text",
+      "title": "Respect works both ways",
+      "body": "If a friend says no or stop, you stop.\nThat is how we show respect."
+    },
+    {
+      "type": "text",
+      "title": "Touches that keep you safe",
+      "body": "Some touches help keep you safe or healthy,\nlike holding hands to cross the road,\nor a check-up at the doctor's.\nA grown-up can tell you why they are needed."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "If someone will not stop when you say no,\ntell a parent or another grown-up you trust.\nYou will not be in trouble."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Do not make your child hug or kiss anyone; offer a wave or high five instead.\n• Stop tickling the moment they say stop, every time.\n• Ask \"Can I have a hug?\" yourself, and accept a no.\n• Explain when touch is needed for safety or health."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "American Academy of Pediatrics: 10 Tips for Parents to Teach Children about Body Safety and Boundaries\nCleveland Clinic: Autonomy in Children: How To Start Talking To Your Kids About Consent\nNemours KidsHealth: Teaching Kids About Their Bodies"
+    }
+  ]
+}

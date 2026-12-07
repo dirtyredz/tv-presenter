@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "h79-1-body-names",
+  "title": "Body parts have real names",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Body parts have real names",
+      "body": "Every part of your body has a real name.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "image",
+      "title": "You know lots of names",
+      "src": "media/body-outside.svg",
+      "alt": "A child with labels: head, arm, elbow, tummy, hand, knee, foot",
+      "caption": "Head, arm, elbow, tummy, knee, foot...\nEvery body part has a real name."
+    },
+    {
+      "type": "image",
+      "title": "Private parts",
+      "src": "media/private-parts.svg",
+      "alt": "Two children in swimsuits; the parts the swimsuits cover are marked private",
+      "caption": "Some parts of your body are private.\nThey are the parts your swimsuit covers.\nThey have real names too."
+    },
+    {
+      "type": "text",
+      "title": "Names for private parts",
+      "body": "Most girls have a vulva and a vagina.\nThe vulva is on the outside.\nThe vagina is inside the body."
+    },
+    {
+      "type": "text",
+      "title": "Names for private parts",
+      "body": "Most boys have a penis and testicles.\nThe testicles are in a soft bag of skin\ncalled the scrotum."
+    },
+    {
+      "type": "text",
+      "title": "Everybody has these",
+      "body": "Everyone has a bottom (also called buttocks).\nPoo comes out of a hole called the anus.\nEveryone has a chest. When girls grow up, they grow breasts."
+    },
+    {
+      "type": "image",
+      "title": "Grown-ups use these names",
+      "src": "media/doctor.svg",
+      "alt": "A doctor asking Where does it hurt? with a child and a parent",
+      "caption": "Doctors, nurses and parents use the real names.\nThey help grown-ups understand you."
+    },
+    {
+      "type": "text",
+      "title": "Why real names help",
+      "body": "Real names help you tell a grown-up\nif something hurts or itches,\nor if something happened that you did not like.\nThey are not rude words. They are just names."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "You can ask a parent or another grown-up you trust\nany question about your body.\nNo question is silly."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Say the real names calmly; your child copies your tone.\n• Point and ask: \"What is the real name for this part?\"\n• Family nicknames are fine, but make sure your child knows the real words too.\n• Tell your child they can ask you anything about their body."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "American Academy of Pediatrics: 10 Tips for Parents to Teach Children about Body Safety and Boundaries\nAAP HealthyChildren.org: Sexual Behaviors in Young Children\nClark County Children's Justice Center: Anatomically correct names\nNemours KidsHealth: Teaching Kids About Their Bodies; Body Parts & What They Do Glossary\nNationwide Children's Hospital: Genital Exam - Male"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#fffaf0"/>
+<g font-family="Arial, sans-serif" fill="#2b2d42">
+<g font-size="34" fill="#495057" text-anchor="middle">
+<text x="620" y="80">Day 0</text><text x="820" y="80">1</text><text x="1020" y="80">2</text><text x="1220" y="80">3</text><text x="1420" y="80">4</text><text x="1620" y="80">5</text>
+</g>
+<g stroke="#ced4da" stroke-width="3"><line x1="620" y1="95" x2="620" y2="500"/><line x1="1220" y1="95" x2="1220" y2="500"/><line x1="1620" y1="95" x2="1620" y2="500"/></g>
+<text x="580" y="160" font-size="38" font-weight="700" text-anchor="end">Levonorgestrel pill</text>
+<text x="580" y="202" font-size="30" text-anchor="end">US: over the counter, any age</text>
+<rect x="620" y="130" width="600" height="56" rx="10" fill="#2a9d8f"/>
+<text x="580" y="310" font-size="38" font-weight="700" text-anchor="end">Ulipristal pill</text>
+<text x="580" y="352" font-size="30" text-anchor="end">needs a prescription</text>
+<rect x="620" y="280" width="1000" height="56" rx="10" fill="#457b9d"/>
+<text x="580" y="460" font-size="38" font-weight="700" text-anchor="end">Copper IUD</text>
+<text x="580" y="502" font-size="30" text-anchor="end">most effective; fitted by a clinic</text>
+<rect x="620" y="430" width="1000" height="56" rx="10" fill="#7b2cbf"/>
+<text x="840" y="595" font-size="38" font-weight="700" text-anchor="middle">Days after unprotected sex. The sooner, the better.</text>
+</g>
+</svg>

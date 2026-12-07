@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "ls1317a-2-adulting",
+  "title": "Adulting: the everyday basics",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Adulting: the everyday basics",
+      "body": "Appointments, phone calls, forms, resumes and interviews.\nSkills nobody tells you to practice."
+    },
+    {
+      "type": "text",
+      "title": "Appointments",
+      "body": "Write the date, time and place the moment you book.\nPut it in your phone calendar with a reminder.\nArrive a few minutes early.\nCan't go? Call as soon as you know."
+    },
+    {
+      "type": "image",
+      "title": "Making a phone call",
+      "src": "media/call.svg",
+      "alt": "Four steps: say who you are, say why you are calling, write down the answer, say thanks",
+      "caption": "Have a pen and your questions ready before you dial.\nSpeak slowly and clearly."
+    },
+    {
+      "type": "text",
+      "title": "Voicemail and follow-ups",
+      "body": "No answer? Leave a short message.\nSay your name, why you called, and your number twice.\nTry again in a day or two.\nA short polite email or text can also work."
+    },
+    {
+      "type": "text",
+      "title": "Filling out forms",
+      "body": "Read the whole form first.\nUse your full legal name, as on your ID.\nAnswer every question, or write N/A.\nCheck it before you sign.\nKeep a copy or a photo."
+    },
+    {
+      "type": "image",
+      "title": "Papers to keep safe",
+      "src": "media/papers.svg",
+      "alt": "Four cards: photo ID, Social Security card, bank details, copies of forms",
+      "caption": "Keep key papers in one safe place.\nNever share your Social Security number casually."
+    },
+    {
+      "type": "text",
+      "title": "Working as a teen",
+      "body": "Federal rules limit hours and jobs for ages 14-15.\nAt 14-15: 3 hours on a school day, 18 in a school week.\nAt 16-17: no federal hour limits; some jobs are banned.\nStates can have stricter rules. Rules vary by state."
+    },
+    {
+      "type": "image",
+      "title": "Your first resume",
+      "src": "media/resume.svg",
+      "alt": "Four cards: contact info, short summary, school and activities, skills",
+      "caption": "One page is enough.\nList school, clubs, sports, volunteering and any work."
+    },
+    {
+      "type": "text",
+      "title": "Resume tips",
+      "body": "Use a plain, easy-to-read layout.\nUse a professional email address.\nStart each line with an action word: led, helped, built.\nProofread. Ask someone else to read it too.\nSave and send it as a PDF."
+    },
+    {
+      "type": "image",
+      "title": "The interview",
+      "src": "media/interview.svg",
+      "alt": "Four steps: prepare, arrive early, answer clearly, send a thank you",
+      "caption": "Learn about the place before you go.\nPractice answers out loud.\nAsk one question of your own."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Role-play a phone call and an interview together.\n• Let your teen make one real appointment themselves.\n• Look over their first resume and ask what they are proud of.\n• Check your state's youth work rules together."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "U.S. Department of Labor, Wage and Hour Division: Youth Rules; Child Labor Provisions, Non-Agricultural Occupations\nU.S. Department of Labor: Youth Rules, Non-Ag 16 and 17 year olds\nResume, phone and form tips: general practical advice (see SOURCES.md)"
+    }
+  ]
+}

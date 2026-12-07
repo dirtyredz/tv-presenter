@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#f7f7ff"/>
+<text x="840" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#2b2d42">Example: a 28-day cycle</text>
+<rect x="140" y="260" width="1400" height="90" rx="20" fill="#e9ecef" stroke="#adb5bd" stroke-width="4"/>
+<rect x="140" y="260" width="250" height="90" rx="20" fill="#e5383b"/>
+<rect x="640" y="260" width="200" height="90" fill="#80ed99"/>
+<circle cx="815" cy="305" r="26" fill="#fff" stroke="#c97c1a" stroke-width="6"/>
+<g stroke="#6c757d" stroke-width="3">
+<line x1="265" y1="360" x2="265" y2="420"/>
+<line x1="740" y1="250" x2="740" y2="200"/>
+<line x1="815" y1="360" x2="815" y2="420"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#2b2d42" text-anchor="middle">
+<text x="265" y="465" fill="#c1121f">Period starts</text>
+<text x="740" y="150" fill="#2d6a4f">Most likely to get pregnant:</text>
+<text x="740" y="195" fill="#2d6a4f">the 3 days before ovulation and that day</text>
+<text x="815" y="465" fill="#c97c1a">Ovulation (about day 14)</text>
+</g>
+<g font-family="Arial, sans-serif" font-size="34" fill="#495057" text-anchor="middle">
+<text x="165" y="240">Day 1</text>
+<text x="1515" y="240">Day 28</text>
+</g>
+<text x="840" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#2b2d42">Real cycles vary. Ovulation is usually 10 to 16 days before the next period.</text>
+</svg>

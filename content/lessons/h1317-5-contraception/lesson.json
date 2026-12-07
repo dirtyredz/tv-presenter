@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "h1317-5-contraception",
+  "title": "Contraception",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Contraception",
+      "body": "Ways to prevent pregnancy,\nhow well they work, and how to get them.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "text",
+      "title": "What it is",
+      "body": "Contraception (birth control)\nprevents pregnancy.\nThere are many kinds: implants, IUDs,\nshots, pills, patches, rings, condoms.\nA doctor or nurse can help you choose."
+    },
+    {
+      "type": "image",
+      "title": "How well they work",
+      "src": "media/effectiveness.svg",
+      "alt": "Bar chart of pregnancies per 100 people in a year of typical use: implant and IUDs less than 1, shot 4, pill, patch or ring 7, external condom 13, internal condom 21, no method about 85",
+      "caption": "No method is perfect, but some work far better."
+    },
+    {
+      "type": "text",
+      "title": "The most effective",
+      "body": "Implants and IUDs are long-acting:\nonce a clinician puts one in,\nit keeps working for years.\nFewer than 1 in 100 users\nget pregnant in the first year."
+    },
+    {
+      "type": "text",
+      "title": "Condoms do two jobs",
+      "body": "Latex condoms help prevent pregnancy\nand also HIV and other STIs.\nMost other methods do not protect\nagainst STIs.\nSo many people use a condom\nplus another method."
+    },
+    {
+      "type": "text",
+      "title": "Less reliable ways",
+      "body": "Pulling out (withdrawal):\nabout 22 in 100 get pregnant in a year.\nTracking fertile days:\n2 to 23 in 100, depending on how\ncarefully it is done."
+    },
+    {
+      "type": "image",
+      "title": "Emergency contraception",
+      "src": "media/emergency.svg",
+      "alt": "Timeline in days after unprotected sex: levonorgestrel pill best within 3 days, ulipristal pill and copper IUD up to 5 days",
+      "caption": "For after sex without protection,\nor when a method fails."
+    },
+    {
+      "type": "text",
+      "title": "How to get it (US)",
+      "body": "Many pediatricians can prescribe\nbirth control in the office.\nCondoms and the levonorgestrel\nmorning-after pill need no prescription.\nClinics and pharmacies can help too."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Which fact surprised you most?\nWhy might someone use two methods?\nParents: say where they could go\nfor advice, and that they can ask you."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: Contraception and Birth Control\nMethods; Emergency Contraception\nAAP (HealthyChildren.org):\nBirth Control Options for Teens\nFDA: Plan B One-Step information\nNHS: Emergency contraception\nPlanned Parenthood: Birth control"
+    }
+  ]
+}

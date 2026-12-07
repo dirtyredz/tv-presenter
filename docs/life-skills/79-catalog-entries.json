@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ls79-1-money-basics",
+    "title": "Money basics",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls79-2-online-safety",
+    "title": "Staying safe online",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls79-3-kitchen-home-safety",
+    "title": "Kitchen and home safety",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls79-4-friendship-skills",
+    "title": "Friendship skills",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls79-5-first-aid-basics",
+    "title": "First aid basics",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  }
+]

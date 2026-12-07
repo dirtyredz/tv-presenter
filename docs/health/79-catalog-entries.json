@@ -1,0 +1,50 @@
+[
+  {
+    "id": "h79-1-body-names",
+    "title": "Body parts have real names",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h79-2-public-private",
+    "title": "Public and private",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h79-3-my-body-my-rules",
+    "title": "My body belongs to me",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h79-4-safe-unsafe-touch",
+    "title": "Safe touch and unsafe touch",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h79-5-trusted-adults",
+    "title": "Who are my trusted adults?",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h79-6-growing-changing",
+    "title": "Growing and changing",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h79-7-staying-clean",
+    "title": "Staying clean",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h79-8-feelings",
+    "title": "Feelings are OK",
+    "ages": "7-9",
+    "cover": "media/cover.svg"
+  }
+]

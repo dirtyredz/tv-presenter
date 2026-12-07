@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "ls1317a-3-car-and-driving",
+  "title": "Cars, insurance and being safe",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Cars, insurance and being safe",
+      "body": "What a car really costs.\nWhat to do after a crash or a traffic stop."
+    },
+    {
+      "type": "image",
+      "title": "A car costs more than the car",
+      "src": "media/costs.svg",
+      "alt": "Four cards: the car or loan, insurance, gas, repairs and fees",
+      "caption": "Add up every cost, not just the monthly payment.\nAAA 2025: a new car averages about $11,577 a year.\nThat is roughly $965 a month. Budget for the bad month too."
+    },
+    {
+      "type": "text",
+      "title": "Buying with a loan",
+      "body": "Compare rates from the dealer and from a bank or credit union.\nA lower payment can still cost more in total.\nIf you owe more than the car is worth, a trade-in adds debt.\nCheck the final papers match the deal before you sign."
+    },
+    {
+      "type": "image",
+      "title": "What insurance covers",
+      "src": "media/insurance.svg",
+      "alt": "Three cards: liability, collision, comprehensive",
+      "caption": "Liability pays for harm you cause to others.\nCollision and comprehensive cover your own car."
+    },
+    {
+      "type": "text",
+      "title": "Insurance words to know",
+      "body": "Premium: what you pay for the policy.\nDeductible: what you pay before insurance pays.\nA higher deductible can lower your premium.\nMost states require at least basic liability coverage.\nLenders often require more if you finance the car."
+    },
+    {
+      "type": "text",
+      "title": "New drivers and safety",
+      "body": "Every state and DC uses graduated licensing for new drivers.\nIt limits risky situations: night driving, passengers.\nRules vary by state. Check your state DMV.\nWear a seat belt every ride. Put the phone away."
+    },
+    {
+      "type": "image",
+      "title": "After a crash: first steps",
+      "src": "media/crash.svg",
+      "alt": "Four steps: check everyone, call 911 if hurt, move to safety, exchange information",
+      "caption": "Never leave the scene.\nTurn on your hazard lights."
+    },
+    {
+      "type": "text",
+      "title": "After a crash: afterwards",
+      "body": "Take photos of the scene and the damage.\nGet names and phone numbers of any witnesses.\nExchange name, license, plate and insurance details.\nSee a doctor if you ache or feel dizzy later.\nTalk to someone if you feel shaken."
+    },
+    {
+      "type": "image",
+      "title": "If you are pulled over",
+      "src": "media/stop.svg",
+      "alt": "Four steps: pull over safely, hands visible, wait to reach, follow directions",
+      "caption": "Stay calm. Stay in the car.\nTurn on the inside light at night."
+    },
+    {
+      "type": "text",
+      "title": "At a traffic stop",
+      "body": "Tell the officer before you reach for papers.\nDon't argue at the roadside. You can contest a ticket in court.\nSigning a ticket is not admitting guilt.\nIf something seemed wrong, ask for a supervisor later.\nLaws vary by state."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Price a real car together: payment, insurance, gas, repairs.\n• Practice the traffic stop steps in the driver's seat.\n• Keep a small crash checklist in the glove box.\n• Ask your insurer how teen drivers affect your premium."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "NAIC: Auto Insurance; CFPB: Auto loans consumer tool\nIIHS: Teenagers and graduated licensing\nAAA: Your Driving Costs (2025)\nNemours KidsHealth (Teens): What to Do After a Car Crash\nOklahoma DPS; Georgia DDS / AAMVA: traffic stop guidance"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "h1012-9-questions-kids-ask",
+  "title": "Questions kids ask",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Questions kids ask",
+      "body": "Best watched with a grown-up.\nPlain answers to\n\"Is this normal?\""
+    },
+    {
+      "type": "image",
+      "title": "Lots of kids wonder",
+      "src": "media/questions.svg",
+      "alt": "Four colourful question marks",
+      "caption": "Here are some questions\nmany kids your age ask."
+    },
+    {
+      "type": "text",
+      "title": "Earlier or later than my friends?",
+      "body": "That is normal.\nPuberty can start anywhere from 8 to 14.\nYou may change years before or after friends.\nIf you are worried, see a doctor."
+    },
+    {
+      "type": "image",
+      "title": "Same age, different timing",
+      "src": "media/different-timing.svg",
+      "alt": "Five young people of different heights",
+      "caption": "Everyone gets there.\nThere is no race."
+    },
+    {
+      "type": "text",
+      "title": "One breast is bigger?",
+      "body": "Very normal.\nOne side often grows faster at first.\nThey may even out.\nMany adults have different sizes too."
+    },
+    {
+      "type": "text",
+      "title": "Erections for no reason?",
+      "body": "Normal in puberty.\nThere is no \"normal\" number.\nSee a doctor if they hurt\nor worry you."
+    },
+    {
+      "type": "text",
+      "title": "What is this discharge?",
+      "body": "Clear or white discharge can start\n6 to 12 months before a first period.\nIt keeps the vagina healthy.\nSee a doctor if it itches, burns, smells bad,\nor turns green, grey or brown."
+    },
+    {
+      "type": "text",
+      "title": "Is my penis normal?",
+      "body": "There is a wide range of normal sizes.\nIt keeps growing until\nthe end of puberty.\nAsk a doctor if you are worried."
+    },
+    {
+      "type": "text",
+      "title": "No crush yet. Is that OK?",
+      "body": "Yes.\nEveryone is ready at different times.\nMany teens have never had\na boyfriend or girlfriend."
+    },
+    {
+      "type": "text",
+      "title": "Who can I ask?",
+      "body": "A parent or caring grown-up.\nA school nurse or your doctor.\nThere is no silly question."
+    },
+    {
+      "type": "image",
+      "title": "Keep asking",
+      "src": "media/ask.svg",
+      "alt": "A young person asking a trusted adult a question",
+      "caption": "Asking questions\nis how we learn."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: thank them for asking.\nIf you don't know, look it up together.\nKeep a question box or note on the fridge.\nCome back to these answers often."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "KidsHealth (Nemours): Puberty Basics;\nCan Breasts Be Different Sizes?;\nIs It Normal to Get Erections?;\nWhat's This Discharge?; Is My Penis Normal?\nNHS: Early or delayed puberty\nAAP: Your Child's First Crush"
+    }
+  ]
+}

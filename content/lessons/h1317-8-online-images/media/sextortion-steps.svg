@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 500" width="1680" height="500">
+<rect width="1680" height="500" rx="32" fill="#eef1fc"/>
+<g font-family="Arial, sans-serif" fill="#2b2d42">
+<g transform="translate(80,70)"><circle cx="40" cy="40" r="36" fill="#3a4ba8"/><text x="40" y="54" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">1</text><text x="100" y="54" font-size="38" font-weight="700">Don't pay or send more</text></g>
+<g transform="translate(80,210)"><circle cx="40" cy="40" r="36" fill="#3a4ba8"/><text x="40" y="54" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">2</text><text x="100" y="54" font-size="38" font-weight="700">Block the person</text></g>
+<g transform="translate(80,350)"><circle cx="40" cy="40" r="36" fill="#3a4ba8"/><text x="40" y="54" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">3</text><text x="100" y="54" font-size="38" font-weight="700">Don't delete the messages</text></g>
+<g transform="translate(870,70)"><circle cx="40" cy="40" r="36" fill="#3a4ba8"/><text x="40" y="54" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">4</text><text x="100" y="54" font-size="38" font-weight="700">Report the account</text></g>
+<g transform="translate(870,210)"><circle cx="40" cy="40" r="36" fill="#3a4ba8"/><text x="40" y="54" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">5</text><text x="100" y="54" font-size="38" font-weight="700">Tell a trusted adult</text></g>
+<g transform="translate(870,350)"><circle cx="40" cy="40" r="36" fill="#3a4ba8"/><text x="40" y="54" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">6</text><text x="100" y="54" font-size="38" font-weight="700">Use Take It Down</text></g>
+</g>
+</svg>

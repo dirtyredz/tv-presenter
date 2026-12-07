@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 640" width="1680" height="640">
+<rect width="1680" height="640" rx="32" fill="#f8f9fa"/>
+<g font-family="Arial, sans-serif" fill="#2b2d42">
+<text x="440" y="150" font-size="42" font-weight="700" text-anchor="end">Bullied at school</text>
+<rect x="480" y="100" width="446" height="56" rx="8" fill="#7b2cbf"/><text x="944" y="142" font-size="40" font-weight="700">29%</text>
+<rect x="480" y="166" width="246" height="56" rx="8" fill="#adb5bd"/><text x="744" y="208" font-size="40">16%</text>
+<text x="440" y="370" font-size="42" font-weight="700" text-anchor="end">Felt sad or hopeless</text>
+<rect x="480" y="320" width="1000" height="56" rx="8" fill="#7b2cbf"/><text x="1498" y="362" font-size="40" font-weight="700">65%</text>
+<rect x="480" y="386" width="477" height="56" rx="8" fill="#adb5bd"/><text x="975" y="428" font-size="40">31%</text>
+<rect x="480" y="530" width="38" height="38" rx="6" fill="#7b2cbf"/><text x="532" y="562" font-size="34">LGBTQ+ students</text>
+<rect x="860" y="530" width="38" height="38" rx="6" fill="#adb5bd"/><text x="912" y="562" font-size="34">Other students</text>
+<text x="840" y="615" font-size="28" fill="#6c757d" text-anchor="middle">US high school students, CDC Youth Risk Behavior Survey 2023</text>
+</g>
+</svg>

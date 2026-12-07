@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "ls1012-4-mental-health",
+  "title": "Stress, worry, sleep and getting help",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Stress, worry, sleep and getting help",
+      "body": "What stress and worry are,\nhow sleep helps, and who to talk to.\nThis is general information, not medical advice."
+    },
+    {
+      "type": "image",
+      "title": "Stress is normal",
+      "src": "media/stress.svg",
+      "alt": "Three boxes: a little stress can help, a lot feels heavy, stress that lasts too long needs support",
+      "caption": "Stress is a normal reaction to change and challenge.\nIt can come from good events too."
+    },
+    {
+      "type": "image",
+      "title": "Things that help",
+      "src": "media/coping.svg",
+      "alt": "Six boxes: calm breathing, play or art, music or reading, time outside, friends, regular routines",
+      "caption": "Breaks and routines build calm.\nFeeling close to people who care is a big buffer."
+    },
+    {
+      "type": "text",
+      "title": "What is anxiety?",
+      "body": "Anxiety is worry about something that might happen.\nA little can help keep you safe.\nIt is a bigger problem when it will not go away\nand gets in the way of your life."
+    },
+    {
+      "type": "image",
+      "title": "Body clues",
+      "src": "media/body-clues.svg",
+      "alt": "A person beside three boxes: stomachache and headache; racing heart, sweating, shaky; trouble sleeping or eating",
+      "caption": "Worry can show up as how your body feels.\nA doctor check-up can rule out other causes."
+    },
+    {
+      "type": "image",
+      "title": "Sleep matters",
+      "src": "media/sleep.svg",
+      "alt": "Nine to twelve hours of sleep, with do and avoid lists for bedtime habits",
+      "caption": "Kids 6 to 12 need 9 to 12 hours a day."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "Tell a parent or another adult you trust.\nKeep telling until someone helps.\nA doctor or therapist can help with worry that stays.\nTalking is a strong thing to do."
+    },
+    {
+      "type": "image",
+      "title": "988: free, any time",
+      "src": "media/help-988.svg",
+      "alt": "Three boxes: call 988, text 988, chat at 988lifeline.org, with a reminder to call 911 in danger",
+      "caption": "The 988 Lifeline is free and private, 24 hours a day.\nYou can also call 988 to help a friend."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask: what makes your body feel tense or tired?\n• Keep routines steady; listen without fixing.\n• Mention 988 and 911, and who else they can tell.\n• Talk to your pediatrician if worry lingers."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Nemours KidsHealth: Childhood Stress: How Parents Can Help\nNemours KidsHealth: Anxiety Disorders in Children\nCDC: About Sleep\n988 Suicide & Crisis Lifeline: 988lifeline.org"
+    }
+  ]
+}

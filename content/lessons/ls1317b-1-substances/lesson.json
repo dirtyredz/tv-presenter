@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "ls1317b-1-substances",
+  "title": "Alcohol, vaping, cannabis and fentanyl: the facts",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Alcohol, vaping, cannabis and fentanyl",
+      "body": "What the evidence says, with no lectures.\nThis lesson is about facts so you can decide with them."
+    },
+    {
+      "type": "text",
+      "title": "Why age matters",
+      "body": "The brain keeps developing until about age 25.\nNicotine can affect attention, learning, mood and impulse control.\nStarting cannabis young raises the risk of a use disorder.\nStarting alcohol early makes problems later more likely."
+    },
+    {
+      "type": "image",
+      "title": "Alcohol: the numbers",
+      "src": "media/alcohol-numbers.svg",
+      "alt": "Three cards: alcohol is the most used drug under 21; about 4,000 deaths a year under 21; 9 percent of high schoolers binge drank in the past month",
+      "caption": "Most high schoolers did not binge drink. Many teens choose not to drink at all."
+    },
+    {
+      "type": "text",
+      "title": "Alcohol: risks and emergencies",
+      "body": "Injuries, violence and drinking and driving.\nSlower brain development and lower grades.\nPoisoning signs: confusion, vomiting, slow breathing.\nCannot wake them? Call 911 and turn them on their side."
+    },
+    {
+      "type": "text",
+      "title": "Vaping and nicotine",
+      "body": "Nicotine is addictive: cravings, and trouble stopping.\nAerosol can hold cancer-causing chemicals and heavy metals.\nFewer chemicals than cigarette smoke does not mean safe.\nBatteries have caused fires, mostly while charging."
+    },
+    {
+      "type": "text",
+      "title": "Cannabis: risks",
+      "body": "Cannabis affects memory, attention and reaction time.\nAbout 3 in 10 people who use it have a use disorder.\nEdibles act late, and high-THC products raise poisoning risk.\nIt hurts driving, and alcohol makes it worse."
+    },
+    {
+      "type": "text",
+      "title": "Fentanyl and fake pills",
+      "body": "Illegally made fentanyl is pressed into counterfeit pills.\nThey can look like oxycodone or Xanax.\nYou cannot see, taste or smell it.\nIt was involved in most US overdose deaths in 2023."
+    },
+    {
+      "type": "image",
+      "title": "If someone overdoses",
+      "src": "media/overdose-steps.svg",
+      "alt": "Four steps: spot it, give naloxone, call 911, stay with them",
+      "caption": "Naloxone will not harm someone who has no opioids in their body. Some states let pharmacists give it without a prescription."
+    },
+    {
+      "type": "text",
+      "title": "Never use alone",
+      "body": "Overdose is more dangerous when no one can call for help.\nNever Use Alone is a 24/7 hotline: 800-484-3731.\nA volunteer stays on the line while you use.\nIf you stop responding, they send help to your address.\nBest choice: do not use. Help: 1-800-662-HELP."
+    },
+    {
+      "type": "text",
+      "title": "Good Samaritan laws",
+      "body": "Good Samaritan laws protect some people who call 911 for an overdose.\nThey can shield you from certain drug charges.\nMost states and D.C. have one. What it covers varies by state.\nIf you are unsure, call 911 anyway and stay with them."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask what they hear from friends and online, then share the facts.\n• Fake pills are a real risk: a pill that did not come from a pharmacy can contain fentanyl.\n• Say clearly: \"You can always call me, any time, no matter what.\"\n• Consider keeping naloxone at home."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: Underage Drinking; Vaping; Cannabis; Fentanyl\nFDA: Access to Naloxone\nMedlinePlus: Alcohol poisoning\nGAO: Good Samaritan laws; Never Use Alone (neverusealone.com)\nAAP HealthyChildren.org: Substance Use"
+    }
+  ]
+}

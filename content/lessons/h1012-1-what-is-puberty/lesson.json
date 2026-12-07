@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "h1012-1-what-is-puberty",
+  "title": "What is puberty?",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "What is puberty?",
+      "body": "Best watched with a grown-up.\nToday we learn how bodies\nstart to grow up."
+    },
+    {
+      "type": "image",
+      "title": "Growing up",
+      "src": "media/growing-up.svg",
+      "alt": "A child, a growing young person and an adult, with arrows between them",
+      "caption": "Puberty is when a child's body slowly\nchanges into an adult's body."
+    },
+    {
+      "type": "image",
+      "title": "It starts in the brain",
+      "src": "media/brain-signal.svg",
+      "alt": "The brain sends a signal to the pituitary gland, which sends out hormones",
+      "caption": "The brain tells a small gland, the pituitary,\nto send out hormones."
+    },
+    {
+      "type": "text",
+      "title": "Hormones, in plain words",
+      "body": "Hormones are messengers\nyour body makes itself.\nThey travel in the blood\nand tell the body to change.\nTwo big ones: estrogen and testosterone."
+    },
+    {
+      "type": "image",
+      "title": "When does it start?",
+      "src": "media/age-range.svg",
+      "alt": "Bars showing puberty usually starts between 8 and 13 for bodies with ovaries and between 9 and 14 for bodies with testes",
+      "caption": "Everyone has their own timing.\nStarting earlier or later is usually normal."
+    },
+    {
+      "type": "image",
+      "title": "A growth spurt",
+      "src": "media/growth-spurt.svg",
+      "alt": "A row of figures getting taller, with a big jump in the middle",
+      "caption": "About a quarter of your height growth\nhappens during puberty."
+    },
+    {
+      "type": "text",
+      "title": "Slow and steady",
+      "body": "Puberty happens in steps,\nover several years.\nYour body knows the way.\nThere is no race."
+    },
+    {
+      "type": "text",
+      "title": "When to check with a doctor",
+      "body": "If changes start before age 8 or 9,\nor have not started by 13 or 14,\na doctor can check.\nMost of the time, all is well."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: ask what they already know.\nShare when puberty started for you.\nSay every question is a good question.\nRemind them timing is different for everyone."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "AAP HealthyChildren.org:\nPhysical Changes During Puberty\nNIH (NICHD): What causes normal puberty?\nNHS: Early or delayed puberty\nKidsHealth (Nemours): Puberty Basics"
+    }
+  ]
+}

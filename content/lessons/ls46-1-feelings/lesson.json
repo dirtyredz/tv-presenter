@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "ls46-1-feelings",
+  "title": "Feelings and their names",
+  "ages": "4-6",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Feelings and their names",
+      "body": "Feelings are inside you.\nWe will learn their names.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "All feelings are okay",
+      "body": "Happy. Sad. Mad. Scared.\nEvery feeling is okay.\nEveryone has feelings, even grown-ups."
+    },
+    {
+      "type": "image",
+      "title": "Feeling faces",
+      "src": "media/faces.svg",
+      "alt": "Four faces: happy, sad, mad and scared",
+      "caption": "Happy, sad, mad, scared.\nWhich one are you today?"
+    },
+    {
+      "type": "text",
+      "title": "Feelings in my body",
+      "body": "Mad can feel hot, with tight fists.\nScared can feel like a fast heart.\nYour body gives clues."
+    },
+    {
+      "type": "image",
+      "title": "Clues in my body",
+      "src": "media/body-feelings.svg",
+      "alt": "Two children: one mad with tight fists, one scared with a fast heart",
+      "caption": "Mad and scared feel different in the body."
+    },
+    {
+      "type": "text",
+      "title": "Say the feeling",
+      "body": "Use words: \"I feel mad.\"\nWords help grown-ups help you.\nHitting and yelling do not help."
+    },
+    {
+      "type": "image",
+      "title": "What can I do?",
+      "src": "media/calm-steps.svg",
+      "alt": "Three circles: Breathe, Hug, Say it",
+      "caption": "Breathe slowly. Ask for a hug. Say how you feel."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Name feelings out loud in simple words, once everyone is calm.\n• If you guess wrong, let your child correct you, then try again.\n• Read feelings books and ask \"Who looks mad?\"\n• Accept every feeling; help with what to do next."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: Tips for Noticing and Naming Emotions\nZERO TO THREE: First Feelings; Your Calm Is Their Calm\nHealthyChildren.org (AAP): Helping Little People Manage Big Feelings\nNemours KidsHealth: Teacher's Guide, Feelings (PreK to Grade 2)\nPBS Parents: Breathing Exercises to Help Calm Young Children"
+    }
+  ]
+}

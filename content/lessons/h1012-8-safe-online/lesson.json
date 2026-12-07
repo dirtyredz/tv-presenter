@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "h1012-8-safe-online",
+  "title": "Staying safe online",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Staying safe online",
+      "body": "Best watched with a grown-up.\nHow to keep yourself safe\nin games, chats and apps."
+    },
+    {
+      "type": "image",
+      "title": "Keep it private",
+      "src": "media/private-info.svg",
+      "alt": "Four tiles: full name and address, your school, phone number, passwords never share",
+      "caption": "Never share these online.\nNot even your password with a best friend."
+    },
+    {
+      "type": "image",
+      "title": "Who is it really?",
+      "src": "media/who-is-it.svg",
+      "alt": "A phone, a chat bubble and a masked face",
+      "caption": "Never meet someone from online\nwithout a parent saying yes and coming too."
+    },
+    {
+      "type": "text",
+      "title": "Think before you share",
+      "body": "Ask a grown-up before you post a photo.\nAsk friends before you share their photos.\nOnce a picture is sent,\nit can be copied and passed on."
+    },
+    {
+      "type": "image",
+      "title": "Your body is private",
+      "src": "media/no-body-pictures.svg",
+      "alt": "A camera next to a stop sign",
+      "caption": "If anyone asks for a picture of your body,\ndon't send it. Tell a grown-up."
+    },
+    {
+      "type": "image",
+      "title": "Warning signs",
+      "src": "media/red-flags.svg",
+      "alt": "Four tiles: keep this a secret, gifts or money, asks for pictures, threats or pressure",
+      "caption": "Someone who wants secrets, gives gifts,\nor asks for pictures is not safe."
+    },
+    {
+      "type": "text",
+      "title": "If someone threatens you",
+      "body": "Some people trick kids into sending pictures,\nthen threaten them.\nDon't pay. Don't send more.\nDon't delete the messages.\nTell a grown-up right away."
+    },
+    {
+      "type": "image",
+      "title": "What to do",
+      "src": "media/what-to-do.svg",
+      "alt": "Four tiles: stop and block, save the messages, tell a grown-up, it is not your fault",
+      "caption": "Report and block the account.\nYou can stop any chat at any time."
+    },
+    {
+      "type": "text",
+      "title": "It is never your fault",
+      "body": "If something goes wrong online,\ntelling a grown-up is the right thing.\nThe person who pressures or threatens you\nis to blame, not you."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: promise to stay calm if they tell you.\nLearn block and report on their apps.\nReport: report.cybertip.org, 1-800-843-5678\nRemove images: takeitdown.ncmec.org"
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "KidsHealth (Nemours): Internet Safety; Online ID\nNCMEC: NetSmartz Sextortion; Sextortion;\nTake It Down; Grooming in the Digital Age\nCommon Sense Media: Online predators"
+    }
+  ]
+}

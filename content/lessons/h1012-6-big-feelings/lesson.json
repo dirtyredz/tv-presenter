@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "h1012-6-big-feelings",
+  "title": "Big feelings and moods",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Big feelings and moods",
+      "body": "Best watched with a grown-up.\nWhy moods change in puberty,\nand what helps."
+    },
+    {
+      "type": "image",
+      "title": "Up and down",
+      "src": "media/mood-graph.svg",
+      "alt": "A line that goes up and down quickly, like changing moods",
+      "caption": "Puberty hormones can change how you feel.\nMoods can switch fast."
+    },
+    {
+      "type": "text",
+      "title": "Your growing brain",
+      "body": "The feelings part of the brain\ngrows up early.\nThe planning and calming part\nkeeps growing into your twenties."
+    },
+    {
+      "type": "image",
+      "title": "Sleep helps",
+      "src": "media/sleep.svg",
+      "alt": "A moon and a bed",
+      "caption": "Being tired can make you sadder\nand grumpier. Sleep is a superpower."
+    },
+    {
+      "type": "text",
+      "title": "All feelings are OK",
+      "body": "Happy, angry, sad, worried, excited.\nIt is OK to cry.\nBig feelings usually pass.\nWhat matters is what we do next."
+    },
+    {
+      "type": "image",
+      "title": "Ways to cope",
+      "src": "media/coping.svg",
+      "alt": "Four tiles: slow breaths or count to 10, move your body, talk to someone, write, draw or make music",
+      "caption": "Keeping feelings inside can make them worse.\nLet them out in a safe way."
+    },
+    {
+      "type": "text",
+      "title": "When to ask for help",
+      "body": "Sad, worried or grumpy most of the time.\nNo fun in things you used to love.\nBig changes in eating or sleep.\nTell a grown-up you trust."
+    },
+    {
+      "type": "text",
+      "title": "If you ever want to hurt yourself",
+      "body": "Tell a grown-up right away.\nIn the US you can call or text 988,\nany time, day or night. It is free."
+    },
+    {
+      "type": "image",
+      "title": "Asking is brave",
+      "src": "media/ask-for-help.svg",
+      "alt": "A young person talking with a trusted adult",
+      "caption": "A parent, teacher, school counselor\nor doctor can help."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: listen first, fix later.\nName your own feelings out loud.\nProtect bedtime and screens at night.\nIf low moods last, call your doctor."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "KidsHealth (Nemours): Why Am I in Such a Bad Mood?\nAAP: What's Going On in the Teenage Brain?\nCDC: Sleep; Anxiety and Depression in Children\n988 Suicide & Crisis Lifeline"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "h1012-7-friends-crushes",
+  "title": "Friends, crushes and respect",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Friends, crushes and respect",
+      "body": "Best watched with a grown-up.\nNew feelings, good friends,\nand treating people well."
+    },
+    {
+      "type": "image",
+      "title": "What is a crush?",
+      "src": "media/crush.svg",
+      "alt": "Two young people with a heart between them",
+      "caption": "A crush is a special feeling for someone.\nIt can make you nervous, shy or excited."
+    },
+    {
+      "type": "text",
+      "title": "Crushes are normal",
+      "body": "Some kids have crushes.\nSome don't, and that is normal too.\nA crush can last days, weeks or longer.\nYou choose who you tell."
+    },
+    {
+      "type": "text",
+      "title": "Keep it kind",
+      "body": "Teasing is never fun.\nDon't tease others about a crush.\nA parent is a good person\nto talk to about feelings."
+    },
+    {
+      "type": "image",
+      "title": "A good friend",
+      "src": "media/good-friend.svg",
+      "alt": "Four tiles: fun to be around, you can trust them, they respect you, you can talk it through",
+      "caption": "Good friends are kind, and they\ntalk about problems instead of teasing."
+    },
+    {
+      "type": "image",
+      "title": "Respect a no",
+      "src": "media/respect-no.svg",
+      "alt": "A stop sign saying no means no, and a green check saying say OK and be kind",
+      "caption": "If someone says no, or is not interested,\naccept it and stay kind."
+    },
+    {
+      "type": "text",
+      "title": "No pressure",
+      "body": "You never have to do something\nthat feels wrong.\nGood friends will not make you explain\nor say sorry for saying no."
+    },
+    {
+      "type": "image",
+      "title": "Handling pressure",
+      "src": "media/peer-pressure.svg",
+      "alt": "Four tiles: trust your gut feeling, plan what you will say, a code word with parents, go to a grown-up if it is unsafe",
+      "caption": "Having even one friend on your side\nmakes it easier to say no."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Grown-ups: don't tease about crushes.\nAgree a code word they can text you\nto get picked up, no questions asked.\nTalk about how to take and give a no."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "KidsHealth (Nemours): Crushes;\nHow to Handle Peer Pressure\nAAP HealthyChildren.org:\nYour Child's First Crush"
+    }
+  ]
+}

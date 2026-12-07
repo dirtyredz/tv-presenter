@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "h79-8-feelings",
+  "title": "Feelings are OK",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Feelings are OK",
+      "body": "Everyone has feelings.\nLet's learn to name them and calm down.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "All feelings are OK",
+      "body": "Happy, sad, angry, scared: everyone feels them.\nAll feelings are OK.\nWhat we do with them is what matters."
+    },
+    {
+      "type": "image",
+      "title": "Name that feeling",
+      "src": "media/feelings-faces.svg",
+      "alt": "Six faces: happy, sad, angry, scared, worried and calm",
+      "caption": "Happy, sad, angry, scared, worried, calm.\nSaying the name of a feeling helps you understand it."
+    },
+    {
+      "type": "image",
+      "title": "Feelings in your body",
+      "src": "media/feelings-body.svg",
+      "alt": "A child with labels: hot face, fast heartbeat, butterflies in tummy, tight fists",
+      "caption": "Feelings show up in your body:\na hot face, a fast heartbeat, butterflies in your tummy, tight fists."
+    },
+    {
+      "type": "image",
+      "title": "Calm down: breathe",
+      "src": "media/flower-candle.svg",
+      "alt": "A flower to smell and a candle to blow out",
+      "caption": "Smell the flower: breathe in slowly through your nose.\nBlow out the candle: breathe out slowly. Do it 3 times."
+    },
+    {
+      "type": "image",
+      "title": "More ways to calm down",
+      "src": "media/calm-tools.svg",
+      "alt": "Five ideas: count to 10, move your body, squeeze a pillow, draw it, talk to someone",
+      "caption": "Count to 10. Move your body. Squeeze a pillow.\nDraw how you feel. Talk to someone."
+    },
+    {
+      "type": "text",
+      "title": "Big feelings, safe choices",
+      "body": "It is OK to feel angry.\nIt is not OK to hurt people, animals or things.\nUse your words: \"I feel angry because...\""
+    },
+    {
+      "type": "text",
+      "title": "Ask for help",
+      "body": "If a feeling is too big,\nor it stays for a long time,\ntell a grown-up you trust. Talking helps."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "A parent, a grandparent, a teacher,\na school counsellor or a doctor.\nYou never have to handle big feelings alone."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Name your own feelings out loud: \"I feel frustrated, so I'm taking a breath.\"\n• When your child is upset, name the feeling before solving the problem.\n• Practise flower-and-candle breathing together when everyone is calm.\n• If sadness or worry lasts for weeks, talk to your child's doctor."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: Tips for Noticing and Naming Emotions\nAAP HealthyChildren.org: Helping Little People Manage Big Feelings\nNemours KidsHealth: 10 Ways to Manage Everyday Stress; Talking to Your Parents or Other Adults"
+    }
+  ]
+}

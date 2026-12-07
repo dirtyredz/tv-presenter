@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src __ORIGIN__; img-src 'self'; style-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__APP_NAME__</title>
+<link rel="stylesheet" href="shell.css">
+</head>
+<body data-origin="__ORIGIN__" data-timeout="__TIMEOUT__">
+<main id="status" class="status">Loading lessons...</main>
+<main id="error" class="status error" hidden>
+  <h1>Can't reach the lesson server</h1>
+  <p>Press OK to try again.</p>
+</main>
+<script src="shell.js"></script>
+</body>
+</html>

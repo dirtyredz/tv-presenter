@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "ls46-3-body-safety",
+  "title": "My body belongs to me",
+  "ages": "4-6",
+  "slides": [
+    {
+      "type": "text",
+      "title": "My body belongs to me",
+      "body": "Your body is yours.\nYou can learn to keep it safe.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Real names for my body",
+      "body": "Every body part has a real name.\nGrown-ups can tell you the names.\nKnowing names helps you tell."
+    },
+    {
+      "type": "image",
+      "title": "Private parts",
+      "src": "media/swimsuit.svg",
+      "alt": "A child with a swimsuit area marked private",
+      "caption": "The parts a swimsuit covers are private.\nThey belong to you."
+    },
+    {
+      "type": "text",
+      "title": "Okay touch and not-okay touch",
+      "body": "Okay touch: a hug you want, a high five.\nNot-okay touch hurts or feels yucky.\nNo one should touch your private parts.\nA doctor can check, with a grown-up you trust."
+    },
+    {
+      "type": "image",
+      "title": "You can say no",
+      "src": "media/say-no.svg",
+      "alt": "A stop sign and a tell sign",
+      "caption": "You can say \"No!\"\nThen tell a grown-up you trust."
+    },
+    {
+      "type": "text",
+      "title": "Surprises and secrets",
+      "body": "Surprises are fun, like a birthday gift.\nNo grown-up should ask you to keep a secret from your parents.\nIf someone does, tell."
+    },
+    {
+      "type": "image",
+      "title": "Who can I tell?",
+      "src": "media/safe-grownups.svg",
+      "alt": "Four trusted grown-ups: parent, teacher, family and helper",
+      "caption": "Tell a grown-up you trust.\nIf they do not listen, tell another."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Use real body part names; say \"private\" parts are not for others to see or touch.\n• Let your child say no, even to hugs from relatives.\n• Say often: \"You can tell me anything. I will listen and believe you.\"\n• Help your child name several safe adults."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "HealthyChildren.org (AAP): Preventing Child Sexual Abuse: What Parents Need to Know\nHealthyChildren.org (AAP): Sexual Behaviors in Young Children\nNemours KidsHealth: Teaching Kids About Their Bodies\nAAP: 10 Tips for Parents to Teach Children about Body Safety and Boundaries\nChildren's Wisconsin: Bodies and Boundaries\nChildren's Healthcare of Atlanta: Teaching Kids About Body Safety"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "h79-6-growing-changing",
+  "title": "Growing and changing",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Growing and changing",
+      "body": "Your body is growing every day.\nEvery body grows in its own way.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "image",
+      "title": "You are growing",
+      "src": "media/growth-steps.svg",
+      "alt": "A baby, a kid, a teenager and a grown-up in a row, getting taller",
+      "caption": "You started as a baby. Now you are a kid.\nOne day you will be a teenager, then a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Taller every year",
+      "body": "Kids your age grow about 5 to 6 centimetres\n(2 to 2.5 inches) taller each year.\nYou keep growing until you are a grown-up."
+    },
+    {
+      "type": "image",
+      "title": "Same age, different sizes",
+      "src": "media/same-age.svg",
+      "alt": "Five children of the same age standing in a row, all different heights",
+      "caption": "These kids are all 8 years old.\nSome are taller and some are shorter. That is normal."
+    },
+    {
+      "type": "text",
+      "title": "Why are we different?",
+      "body": "How tall you grow mostly comes from your family.\nIt is in your genes, like the colour of your eyes."
+    },
+    {
+      "type": "image",
+      "title": "Every body is different",
+      "src": "media/every-body.svg",
+      "alt": "Five different children with different skin, hair, heights and one with glasses",
+      "caption": "Bodies come in lots of shapes, sizes and colours.\nDifferent is normal."
+    },
+    {
+      "type": "image",
+      "title": "Helping your body grow",
+      "src": "media/grow-strong.svg",
+      "alt": "A moon for sleep, a water bottle and an apple",
+      "caption": "Sleep, water, good food and lots of play help you grow.\nKids your age need 9 to 12 hours of sleep each night."
+    },
+    {
+      "type": "text",
+      "title": "Bigger changes later",
+      "body": "In a few years, your body will start to change even more.\nThis is called puberty.\nIt starts at different ages for different kids,\nanywhere from about 8 to 14."
+    },
+    {
+      "type": "text",
+      "title": "Be kind about bodies",
+      "body": "Never tease anyone about how their body looks.\nYour body is great just the way it is."
+    },
+    {
+      "type": "text",
+      "title": "Who can I talk to?",
+      "body": "If you have questions about growing,\nask a parent or another grown-up you trust.\nA doctor can answer questions too."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Measure your child against a door frame and talk about how they have grown.\n• Explain that every child grows at their own speed.\n• Talk about bodies with respect; avoid comments on weight or looks.\n• Puberty can begin at 8; it is fine to start simple talks about it now."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Nemours KidsHealth: Normal Growth for 6- to 12-Year-Olds; Body Parts & What They Do Glossary\nAAP HealthyChildren.org: Physical Development of School Age Children\nNHS: Early or delayed puberty\nCDC: About Sleep"
+    }
+  ]
+}

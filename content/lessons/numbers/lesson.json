@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "id": "numbers",
+  "title": "Numbers 1 to 10",
+  "ages": "4-6",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Numbers 1 to 10",
+      "body": "Let's count from one to ten!"
+    },
+    {
+      "type": "image",
+      "title": "1  -  one",
+      "src": "media/1.svg",
+      "alt": "1 star",
+      "caption": "Count with me: 1!\nOne star."
+    },
+    {
+      "type": "image",
+      "title": "2  -  two",
+      "src": "media/2.svg",
+      "alt": "2 apples",
+      "caption": "Count with me: 1, 2!\nTwo apples."
+    },
+    {
+      "type": "image",
+      "title": "3  -  three",
+      "src": "media/3.svg",
+      "alt": "3 balls",
+      "caption": "Count with me: 1, 2, 3!\nThree balls."
+    },
+    {
+      "type": "image",
+      "title": "4  -  four",
+      "src": "media/4.svg",
+      "alt": "4 fish",
+      "caption": "Count with me: 1, 2, 3, 4!\nFour fish."
+    },
+    {
+      "type": "image",
+      "title": "5  -  five",
+      "src": "media/5.svg",
+      "alt": "5 flowers",
+      "caption": "Count with me: 1, 2, 3, 4, 5!\nFive flowers."
+    },
+    {
+      "type": "image",
+      "title": "6  -  six",
+      "src": "media/6.svg",
+      "alt": "6 stars",
+      "caption": "Count with me: 1, 2, 3, 4, 5, 6!\nSix stars."
+    },
+    {
+      "type": "image",
+      "title": "7  -  seven",
+      "src": "media/7.svg",
+      "alt": "7 apples",
+      "caption": "Count with me: 1, 2, 3, 4, 5, 6, 7!\nSeven apples."
+    },
+    {
+      "type": "image",
+      "title": "8  -  eight",
+      "src": "media/8.svg",
+      "alt": "8 balls",
+      "caption": "Count with me: 1, 2, 3, 4, 5, 6, 7, 8!\nEight balls."
+    },
+    {
+      "type": "image",
+      "title": "9  -  nine",
+      "src": "media/9.svg",
+      "alt": "9 fish",
+      "caption": "Count with me: 1, 2, 3, 4, 5, 6, 7, 8, 9!\nNine fish."
+    },
+    {
+      "type": "image",
+      "title": "10  -  ten",
+      "src": "media/10.svg",
+      "alt": "10 flowers",
+      "caption": "Count with me: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10!\nTen flowers."
+    }
+  ]
+}

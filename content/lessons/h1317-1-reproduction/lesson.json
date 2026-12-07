@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "h1317-1-reproduction",
+  "title": "How reproduction works",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "How reproduction works",
+      "body": "The body parts involved and how\na pregnancy starts, the way a doctor\nwould explain it.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "image",
+      "title": "Female reproductive system",
+      "src": "media/female-anatomy.svg",
+      "alt": "Simple labelled diagram of the uterus, fallopian tubes, ovaries, cervix and vagina",
+      "caption": "The ovaries make eggs and hormones.\nThe uterus is where a pregnancy grows."
+    },
+    {
+      "type": "text",
+      "title": "Inside and outside",
+      "body": "The cervix is the lowest part of the uterus.\nThe vagina is a muscular canal that joins\nthe cervix to the outside of the body.\nThe vulva is the name for all\nthe outside genitals."
+    },
+    {
+      "type": "image",
+      "title": "Male reproductive system",
+      "src": "media/male-anatomy.svg",
+      "alt": "Simple labelled diagram of the testicles, epididymis, vas deferens, seminal vesicles, prostate, bladder, urethra and penis",
+      "caption": "The testicles make sperm and testosterone.\nThey sit in the scrotum, a pouch of skin."
+    },
+    {
+      "type": "text",
+      "title": "How sperm travel",
+      "body": "Sperm are stored and mature\nin the epididymis.\nThe vas deferens carries them on.\nThe seminal vesicles and prostate\nadd fluid to make semen.\nSemen leaves through the urethra."
+    },
+    {
+      "type": "image",
+      "title": "The menstrual cycle",
+      "src": "media/cycle.svg",
+      "alt": "A bar showing a 28-day cycle: the period at the start, ovulation around day 14 and the most fertile days just before it",
+      "caption": "Cycle length varies from person to person.\nAbout 28 days is average."
+    },
+    {
+      "type": "text",
+      "title": "Why timing matters",
+      "body": "After ovulation, an egg lives\nabout 12 to 24 hours.\nSperm can live up to about 5 days\ninside the body.\nSo sex in the days before ovulation\ncan lead to pregnancy."
+    },
+    {
+      "type": "image",
+      "title": "How a pregnancy starts",
+      "src": "media/fertilisation.svg",
+      "alt": "Diagram with four numbered steps: egg released, sperm joins egg in the tube, the fertilised egg divides as it travels, it implants in the uterus lining",
+      "caption": "Fertilisation happens in a fallopian tube."
+    },
+    {
+      "type": "image",
+      "title": "Pregnancy",
+      "src": "media/pregnancy-timeline.svg",
+      "alt": "Timeline of about 40 weeks split into three trimesters of about 3 months each",
+      "caption": "Three trimesters, each about 3 months."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "Which word or idea was new to you?\nAny question is a good question.\nParents: share how you learned this,\nand say they can always come to you."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "Cleveland Clinic: reproductive systems,\novulation and pregnancy\nNHS: Periods and fertility\nMedlinePlus: Identifying fertile days\nwomenshealth.gov: Your menstrual cycle\nFull links are in the lesson's SOURCES file."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Key test</title>
+<style>
+body { margin: 0; background: #101820; color: #fff; font: 40px sans-serif; padding: 40px; }
+#last { font-size: 120px; color: #ffd166; }
+#log div { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div>Press remote keys. Return is 10009 (we call preventDefault on it).</div>
+<div id="last">-</div>
+<div id="env"></div>
+<div id="log"></div>
+<script>
+(function () {
+  var last = document.getElementById('last');
+  var log = document.getElementById('log');
+  var env = document.getElementById('env');
+  var count = 0;
+
+  env.textContent = 'tizen object: ' + (typeof tizen !== 'undefined' ? 'present' : 'absent') +
+    ' | top-level: ' + (window.top === window);
+
+  try {
+    if (typeof tizen !== 'undefined' && tizen.tvinputdevice) {
+      tizen.tvinputdevice.registerKey('ColorF0Red');
+      env.textContent += ' | tvinputdevice: registered';
+    } else {
+      env.textContent += ' | tvinputdevice: unavailable';
+    }
+  } catch (e) {
+    env.textContent += ' | tvinputdevice error: ' + e.message;
+  }
+
+  document.addEventListener('keydown', function (e) {
+    var handled = e.keyCode === 10009;
+    if (handled) e.preventDefault();
+    last.textContent = e.keyCode + (handled ? ' (Return, prevented)' : '');
+    var row = document.createElement('div');
+    row.textContent = ++count + ': keyCode=' + e.keyCode + ' key=' + e.key + ' defaultPrevented=' + e.defaultPrevented;
+    log.insertBefore(row, log.firstChild);
+    while (log.children.length > 12) log.removeChild(log.lastChild);
+  });
+})();
+</script>
+</body>
+</html>

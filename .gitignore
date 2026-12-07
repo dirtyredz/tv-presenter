@@ -1,0 +1,13 @@
+.structure-review-pending*
+.structure-review-paused
+.tmp/
+.docket/
+dist/
+node_modules/
+*.p12
+*.pwd
+cert-password.txt
+config/*.local.json
+*.events.jsonl
+*.job.json
+*.stderr.log

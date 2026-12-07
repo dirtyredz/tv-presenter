@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ls1317b-4-home-car-maintenance",
+  "title": "Household and car maintenance basics",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Household and car maintenance basics",
+      "body": "Small checks prevent big problems.\nThis lesson covers the basics a new adult should know."
+    },
+    {
+      "type": "text",
+      "title": "Smoke alarms save lives",
+      "body": "Test every alarm each month.\nChange the batteries when they need it.\nReplace the whole alarm about every 10 years.\nPut one on every level, inside and outside sleeping areas."
+    },
+    {
+      "type": "image",
+      "title": "Your smoke alarm routine",
+      "src": "media/smoke-alarm.svg",
+      "alt": "Three steps: test monthly, replace batteries, replace the alarm every 10 years",
+      "caption": "Pick a day, like the first of the month, so you remember."
+    },
+    {
+      "type": "text",
+      "title": "The breaker panel",
+      "body": "Your home's electricity is split into circuits.\nEach one has a breaker that trips to help prevent fires.\nKnow where the panel is. Some homes have more than one.\nUnsure? Ask an adult. Do not take the cover off."
+    },
+    {
+      "type": "image",
+      "title": "When a breaker trips",
+      "src": "media/breaker.svg",
+      "alt": "Three steps: unplug, reset once, call an electrician if it trips again",
+      "caption": "A breaker that keeps tripping can mean a fault. A licensed electrician finds it."
+    },
+    {
+      "type": "text",
+      "title": "Tire pressure",
+      "body": "The right pressure is on a sticker in the driver's door jamb,\nsometimes the glove box, and in the owner's manual.\nDo not use the maximum number printed on the tire.\nA tire pressure warning light means check them soon."
+    },
+    {
+      "type": "image",
+      "title": "Quick car checks",
+      "src": "media/car-checks.svg",
+      "alt": "Three cards: tire pressure, oil, owner manual",
+      "caption": "The manual lists the right oil grade and the service schedule."
+    },
+    {
+      "type": "text",
+      "title": "Dead battery or breakdown",
+      "body": "Do not guess with jumper cables.\nCheck your manual or call roadside assistance.\nIf it is unsafe, get away from traffic and call 911.\nKeep a charged phone and a flashlight in the car."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Test a smoke alarm together and find the breaker panel.\n• Check tire pressure together once, then let them do it.\n• Show them the owner's manual and roadside number.\n• Ask: \"Who would you call if the car would not start?\""
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "NFPA: Smoke Alarms\nSouthern California Edison: Resetting your breakers\nDOE fueleconomy.gov: Maintaining your car\nOther advice is general, not sourced (see SOURCES.md)"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ls1317a-1-personal-finance",
+    "title": "Money basics for real life",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1317a-2-adulting",
+    "title": "Adulting: the everyday basics",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "ls1317a-3-car-and-driving",
+    "title": "Cars, insurance and being safe",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  }
+]

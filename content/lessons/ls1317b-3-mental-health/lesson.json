@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "ls1317b-3-mental-health",
+  "title": "Mental health: depression, self-harm and helping a friend",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Mental health: depression, self-harm and helping a friend",
+      "body": "Hard stretches are common, and help works.\nThis lesson names signs, ways to get help,\nand how to support a friend."
+    },
+    {
+      "type": "text",
+      "title": "Depression is real and treatable",
+      "body": "It is more than a bad day.\nIt looks different for each person.\nYou may have many signs or only a few.\nTreatment can be talk therapy, medicine, or both."
+    },
+    {
+      "type": "image",
+      "title": "Signs to notice",
+      "src": "media/depression-signs.svg",
+      "alt": "Three cards: feelings, habits, life changes",
+      "caption": "Another sign: thoughts of suicide or self-harm. If that is you, reach out right now."
+    },
+    {
+      "type": "text",
+      "title": "What helps",
+      "body": "Talk to a trusted adult: a parent, teacher or school counselor.\nAsk a doctor about treatment.\nSpend time with people, even when you do not feel like it.\nKeep a steady sleep schedule and stay active, even a short walk."
+    },
+    {
+      "type": "text",
+      "title": "Self-harm",
+      "body": "Some people hurt themselves to cope with strong feelings.\nThe relief is short, because the problem is still there.\nIt can start on impulse and become hard to stop.\nIt is often linked to depression, trauma or other struggles."
+    },
+    {
+      "type": "image",
+      "title": "Getting help for self-harm",
+      "src": "media/self-harm-help.svg",
+      "alt": "Three steps: notice triggers, tell someone, get support",
+      "caption": "If the first adult does not help, ask another one. People who open up often feel relief."
+    },
+    {
+      "type": "text",
+      "title": "Helping a friend",
+      "body": "Ask them directly, and listen without judging.\nDo not dare them, lecture them or act shocked.\nYou cannot fix it alone: tell a trusted adult.\nHelp them reach 988, and check in afterward.\nIn danger right now? Call 911 or 988."
+    },
+    {
+      "type": "text",
+      "title": "Talking safely",
+      "body": "When you talk about suicide or self-harm, keep it safe.\nNo details of how. No graphic descriptions.\nFocus on feelings, support and where help is.\nSharing details can hurt people who are struggling."
+    },
+    {
+      "type": "image",
+      "title": "Help right now",
+      "src": "media/crisis-help.svg",
+      "alt": "Three cards: call or text 988; text HOME to 741741; call 911 in danger",
+      "caption": "Both lines are free and confidential. Counselors can talk about stress, bullying, substance use and self-harm."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask directly and calmly, and listen more than you talk.\n• Say: \"Whatever it is, I want to help, and you will not be in trouble.\"\n• Save 988 in their phone with them.\n• If you worry about immediate safety, call 911 or 988."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "NIMH: Teen Depression; Suicide Prevention\nNemours KidsHealth: Cutting / Self-Injury\n988 Lifeline: Get Help; Help Someone Else\nCrisis Text Line\nSAVE: Media Recommendations (safe messaging)"
+    }
+  ]
+}

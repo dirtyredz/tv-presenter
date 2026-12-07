@@ -1,0 +1,62 @@
+[
+  {
+    "id": "h1317-1-reproduction",
+    "title": "How reproduction works",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-2-consent",
+    "title": "Consent",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-3-healthy-relationships",
+    "title": "Healthy and unhealthy relationships",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-4-sexuality-identity",
+    "title": "Sexuality and identity",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-5-contraception",
+    "title": "Contraception",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-6-stis",
+    "title": "STIs: protection and testing",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-7-pregnancy-choices",
+    "title": "Pregnancy and your choices",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-8-online-images",
+    "title": "Online safety and images",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-9-porn",
+    "title": "Pornography and what it is not",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  },
+  {
+    "id": "h1317-10-mind-body",
+    "title": "Looking after your mind and body",
+    "ages": "13-17",
+    "cover": "media/cover.svg"
+  }
+]

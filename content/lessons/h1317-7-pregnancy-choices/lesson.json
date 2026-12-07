@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "h1317-7-pregnancy-choices",
+  "title": "Pregnancy and your choices",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Pregnancy and your choices",
+      "body": "The early signs, how testing works,\nthe options, and who can help.\n\nBest watched with a parent or trusted adult."
+    },
+    {
+      "type": "image",
+      "title": "Possible early signs",
+      "src": "media/signs.svg",
+      "alt": "Five possible early signs of pregnancy: a missed period, feeling or being sick, sore or tender breasts, feeling very tired, needing to pee more often",
+      "caption": "These can have other causes too.\nA test is how you find out."
+    },
+    {
+      "type": "text",
+      "title": "How pregnancy tests work",
+      "body": "Tests look for a hormone called hCG.\nMost work from the first day\nof a missed period.\nA positive result is almost always right.\nA negative can be wrong if done too early:\nwait a few days and test again."
+    },
+    {
+      "type": "text",
+      "title": "After a positive test",
+      "body": "See a doctor or clinic soon.\nThey can confirm the pregnancy\nand check that you are well.\nTests are sold in pharmacies and stores,\nand doctors and clinics can test you too."
+    },
+    {
+      "type": "image",
+      "title": "The options",
+      "src": "media/options.svg",
+      "alt": "Three panels: parenting, continue the pregnancy and raise the baby; adoption, place the baby with an adoptive family or with relatives; abortion, end the pregnancy with medical care, laws differ by state and country",
+      "caption": "Laws and services differ by place.\nA doctor can explain the rules where you live."
+    },
+    {
+      "type": "text",
+      "title": "Making a decision",
+      "body": "It is a big decision.\nYou deserve accurate information,\nwith no judgment.\nTalking to a parent or trusted adult\ncan really help.\nA doctor can explain every option."
+    },
+    {
+      "type": "text",
+      "title": "Early care matters",
+      "body": "If the pregnancy continues,\nstart prenatal care with a doctor early.\nStay away from alcohol, tobacco and drugs.\nFolic acid helps prevent birth defects\nof the brain and spine.\nAsk a doctor about it."
+    },
+    {
+      "type": "text",
+      "title": "Who can help",
+      "body": "A parent or trusted adult\nYour doctor or pediatrician\nA school nurse or counselor\nA local health center or clinic\nUK: your GP or a sexual health clinic,\nsexual health line 0300 123 7123"
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "What would you want to know first\nif this happened to you or a friend?\nWho would you go to?\nParents: say they can always come to you,\nand that you will listen first."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "NHS: Signs and symptoms of pregnancy;\nDoing a pregnancy test\nMedlinePlus: Pregnancy Test\nwomenshealth.gov: Knowing if you are pregnant\nAAP HealthyChildren: Help Pregnant Teens\nKnow Their Options; CDC: About Folic Acid"
+    }
+  ]
+}

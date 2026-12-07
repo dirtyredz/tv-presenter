@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "ls1012-3-social-media-phones",
+  "title": "Social media and phones",
+  "ages": "10-12",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Social media and phones",
+      "body": "How to use phones and chats in ways\nthat are good for you."
+    },
+    {
+      "type": "image",
+      "title": "Phones and sleep",
+      "src": "media/bedtime.svg",
+      "alt": "A bedtime clock, a crossed-out phone, and text saying put screens away before bed",
+      "caption": "Screens can cut into sleep.\nSwitch off before bed: at least 30 minutes before bed."
+    },
+    {
+      "type": "text",
+      "title": "Screen time that works",
+      "body": "Make some times and places screen-free.\nMeals are a good start.\nA warning sign: screens eating into bedtime.\nTurn off autoplay and extra alerts."
+    },
+    {
+      "type": "image",
+      "title": "Notifications",
+      "src": "media/notifications.svg",
+      "alt": "A phone beside two options: always on, and do not disturb for meals, homework and sleep",
+      "caption": "Use do-not-disturb for meals, homework and sleep."
+    },
+    {
+      "type": "text",
+      "title": "Group chats",
+      "body": "Agree with your family who you chat with.\nKnow how to report a bad post.\nLeaving or muting a chat is OK.\nIf something feels wrong, tell a trusted adult."
+    },
+    {
+      "type": "image",
+      "title": "Messages can travel",
+      "src": "media/screenshots.svg",
+      "alt": "A message is sent, someone forwards it, and it reaches people you never meant",
+      "caption": "Anyone can forward what you send.\nYou never know where it will end up."
+    },
+    {
+      "type": "text",
+      "title": "Privacy settings",
+      "body": "Set your account privacy to the most private option.\nCheck who can see posts and message you.\nKeep your location, phone number and school off your profile.\nRe-check settings now and then."
+    },
+    {
+      "type": "image",
+      "title": "Think first",
+      "src": "media/think-first.svg",
+      "alt": "Three questions: is it kind, is it private, would I be OK if it was shared widely",
+      "caption": "A short pause can prevent a lot of trouble."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Write a family media plan together (HealthyChildren.org).\n• Ask: who is in your group chats? Anything weird?\n• Agree that they can tell you without losing the phone.\n• Charge phones outside the bedroom if you can."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "AAP HealthyChildren.org: How to Build Healthy Digital Habits: 5 Tips for Families\nAAP HealthyChildren.org: How to Make a Family Media Use Plan\nCDC: About Sleep\nStopBullying.gov: What Kids Can Do | Nemours KidsHealth: Internet Safety (teens)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "ls46-5-daily-routines",
+  "title": "My daily routine: teeth, hands and getting dressed",
+  "ages": "4-6",
+  "slides": [
+    {
+      "type": "text",
+      "title": "My daily routine",
+      "body": "Teeth, hands and getting dressed.\nA routine is the same steps each day.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "image",
+      "title": "Brushing my teeth",
+      "src": "media/brush.svg",
+      "alt": "Morning and night brushing for two minutes",
+      "caption": "Brush in the morning and at night.\nBrush for 2 minutes."
+    },
+    {
+      "type": "text",
+      "title": "Toothpaste",
+      "body": "Use a pea-sized dab.\nSpit it out. Do not swallow.\nA grown-up should watch you brush."
+    },
+    {
+      "type": "image",
+      "title": "Washing my hands",
+      "src": "media/handwash.svg",
+      "alt": "Five steps: wet, soap, scrub, rinse, dry",
+      "caption": "Wet. Soap. Scrub. Rinse. Dry.\nScrub for 20 seconds."
+    },
+    {
+      "type": "text",
+      "title": "When do I wash?",
+      "body": "After the bathroom.\nBefore I eat.\nAfter I cough or sneeze."
+    },
+    {
+      "type": "text",
+      "title": "Getting dressed",
+      "body": "Pick clothes for the day.\nTry the easy parts yourself.\nAsk for help with buttons and zips."
+    },
+    {
+      "type": "image",
+      "title": "My day",
+      "src": "media/day.svg",
+      "alt": "Four steps: wake up, brush teeth, get dressed, wash hands",
+      "caption": "Wake up. Brush. Get dressed. Wash hands."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Brush twice a day for two minutes; a pea-sized amount from age 3 (a rice-grain smear under 3).\n• Watch your child brush and teach spitting.\n• Hum \"Happy Birthday\" twice for 20 seconds of scrubbing.\n• Keep water comfortably warm; plain soap is fine."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "CDC: About Handwashing; Oral Health Tips for Children\nAmerican Dental Association: MouthHealthy, Healthy Habits for Babies and Kids\nNemours KidsHealth: Hand Washing: Why It's So Important; Keeping Your Child's Teeth Healthy"
+    }
+  ]
+}

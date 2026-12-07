@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ls79-3-kitchen-home-safety",
+  "title": "Kitchen and home safety",
+  "ages": "7-9",
+  "slides": [
+    {
+      "type": "text",
+      "title": "Kitchen and home safety",
+      "body": "Staying safe around the stove, knives, medicine and cleaners.\n\nBest watched with a grown-up."
+    },
+    {
+      "type": "text",
+      "title": "Ask a grown-up first",
+      "body": "Kids need a grown-up in the kitchen.\nAsk before you use the stove, oven or microwave.\nAsk before you use an appliance."
+    },
+    {
+      "type": "image",
+      "title": "Hot things",
+      "src": "media/stove.svg",
+      "alt": "A stove with two burners and a pot with the handle turned to the back, and flames",
+      "caption": "Pans and stoves stay hot. Do not touch them or the knobs.\nPot handles should point to the back."
+    },
+    {
+      "type": "text",
+      "title": "Knives and sharp things",
+      "body": "Do not touch knives.\nLeave cutting to a grown-up.\nKnives stay out of reach or in a locked place.\nKeep your hands away from running mixers."
+    },
+    {
+      "type": "text",
+      "title": "Medicine and cleaners",
+      "body": "Medicine is not candy.\nOnly take it from a grown-up you trust.\nMedicine and cleaners stay in their own bottles.\nThey are kept locked up, out of sight."
+    },
+    {
+      "type": "image",
+      "title": "Not candy, not food",
+      "src": "media/not-candy.svg",
+      "alt": "Pills, a soap bottle and a laundry pod, each crossed out",
+      "caption": "Laundry pods can look like candy. Do not touch them.\nNever put cleaner in a food or drink container."
+    },
+    {
+      "type": "text",
+      "title": "If you swallowed something",
+      "body": "Tell a grown-up right away.\nDo not make yourself throw up.\nThe grown-up calls Poison Help.\nIf you are alone, call 1-800-222-1222."
+    },
+    {
+      "type": "image",
+      "title": "Poison Help",
+      "src": "media/poison-help.svg",
+      "alt": "The poison help phone number 1-800-222-1222",
+      "caption": "Call for expert help, free, any time.\nPerson not waking up or not breathing? Call 911."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Lock up medicine, cleaners, laundry pods and sharp tools; save 1-800-222-1222 in every phone.\n• Teach the rule: ask first for stove, knives and medicine.\n• Call even if no one looks sick; do not wait for symptoms.\n• Safety latches can fail; locked storage out of sight is better.\n• Never mix cleaning products; bleach with ammonia or an acid makes harmful gas."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "American Academy of Pediatrics HealthyChildren.org: Kitchen Safety: 10 Tips for Families With Young Children; Poison Prevention & Treatment Tips for Parents\nNemours KidsHealth: Cooking With Kids\nPoison Control: Contact us\nPoison Control: Chlorine gas: Get the facts"
+    }
+  ]
+}
