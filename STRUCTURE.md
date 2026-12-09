@@ -13,7 +13,7 @@ presenter (`src/web`) served from ANU; lesson content is data under `content/`.
 - `src/build/` - `build.mjs` entry (`wrapper`, `site`); `wrapper.mjs`, `site.mjs` (copies app, reveal.js, validated content; ES2018 parse check); `serve.mjs` local preview server.
 - `src/tizen/` - packaged launcher: probes the origin, `location.replace`s to it, local retry screen.
 - `scripts/owner/` - shared PowerShell plumbing (logging, final OK/FAILED line, `local-config.ps1` config reader).
-- `scripts/content/` - `preview.ps1` (build + serve on localhost); `generate-abc-numbers.mjs` (writes the alphabet and numbers lessons).
+- `scripts/content/` - `preview.ps1` (build + serve on localhost); `generate-abc-numbers.mjs` (writes the alphabet and numbers lessons); `generate-ai-gifs.mjs` (AI for Teens animated GIFs: SVG frames rasterised with headless Edge, encoded with ffmpeg); `place-ai-images.mjs` (converts generated PNG illustrations to 1280px JPEGs in a lesson's media folder).
 - `scripts/hosting/` - `deploy.ps1` (Valhalla side), `host-anu.ps1` (runs on ANU), `Caddyfile.template`.
 - `scripts/tizen/` - `cert.ps1` (Samsung certificate), `sideload.ps1` Prepare/Install, `a2s-cli.ps1` (Apps2Samsung CLI helpers) and the dry-run test.
 - `tests/` - `node --test` suites: content validation, input rules.
