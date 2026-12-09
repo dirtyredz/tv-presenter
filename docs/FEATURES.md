@@ -5,7 +5,7 @@
 | Sideloaded launcher with host-down retry screen | built (S1), TV check pending |
 | Lesson picker: sections from `catalog.json` as rows of cards (Up/Down between sections, Left/Right within), visible focus, focus remembered, Exit as last row; Return stays on the picker | built (S2, sections S5), desktop-checked |
 | Lessons: Alphabet (A-Z) and Numbers (1-10), ages 4-6 | built (S5) |
-| Lessons: AI for Teens (6 lessons, ages 13-17, 13-14 slides each: AI basics, building with AI, mini project, honest use, safety/privacy, careers); ChatGPT Images illustrations plus own animated GIFs | built, live on ANU, GIF playback on the TV unchecked |
+| Lessons: AI for Teens (6 lessons, ages 13-17, 13-14 slides each: AI basics, building with AI, mini project, honest use, safety/privacy, careers); ChatGPT Images illustrations plus own animated GIFs | built, deployed to ANU (health check OK); GIF playback on the TV unchecked |
 | Lesson navigation: Right/Down/OK next, Left/Up/Return back, Return on slide 1 -> picker, "The End" slide | built (S2), desktop-checked |
 | Slide types: text, image (uncropped), video (MP4 H.264/AAC, OK toggles, visible failure/refusal message) | built (S2) |
 | 1920x1080 stage scaled to the screen, kid-sized type | built (S2) |
