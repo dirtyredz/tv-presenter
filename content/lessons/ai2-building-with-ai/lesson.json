@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "ai2-building-with-ai",
+  "title": "Building software with AI",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "image",
+      "title": "Building software with AI",
+      "src": "media/dev-hero.jpg",
+      "alt": "A teenager and a friendly robot working side by side at a laptop",
+      "caption": "AI can write code in seconds.\nThat does not make you a passenger.\nYou are still the developer."
+    },
+    {
+      "type": "image",
+      "title": "AI coding assistants",
+      "src": "media/assistant.jpg",
+      "alt": "A small robot helper hovering over a code editor",
+      "caption": "They suggest, explain and fix code.\nSome work in a chat window.\nSome live right inside your editor.\nThink of one as a very fast helper."
+    },
+    {
+      "type": "text",
+      "title": "Good prompts are specific",
+      "body": "Vague: \"make a game\".\nBetter: \"a number guessing game\nin one HTML file, with a Reset button\".\nSay what you want and what to avoid."
+    },
+    {
+      "type": "image",
+      "title": "Sharper prompts",
+      "src": "media/prompt-refine.gif",
+      "alt": "Animation: a vague prompt becomes a clear prompt",
+      "caption": "Details turn a guess into a plan."
+    },
+    {
+      "type": "image",
+      "title": "A simple prompt recipe",
+      "src": "media/recipe.svg",
+      "alt": "Three parts: goal, context, limits",
+      "caption": "Goal: what should it do?\nContext: language, tools, what you have.\nLimits: size, style, things to avoid."
+    },
+    {
+      "type": "image",
+      "title": "The developer loop",
+      "src": "media/dev-loop.gif",
+      "alt": "Animation cycling through plan, ask, read, test",
+      "caption": "Then fix, and go around again.\nSmall loops beat one giant request."
+    },
+    {
+      "type": "image",
+      "title": "Read the code first",
+      "src": "media/read-code.jpg",
+      "alt": "A teenager examining code blocks with a magnifying glass",
+      "caption": "Never run code you have not skimmed.\nAsk: \"explain this line by line\".\nIf you can't explain it, ask until you can."
+    },
+    {
+      "type": "image",
+      "title": "Test it yourself",
+      "src": "media/testing.jpg",
+      "alt": "A teenager poking at an app with small bug characters around",
+      "caption": "It ran without errors? Not enough.\nTry normal inputs and weird ones.\nEmpty, huge, wrong type.\nDoes it do what you actually asked?"
+    },
+    {
+      "type": "text",
+      "title": "When the AI gets stuck",
+      "body": "Going in circles? Start a fresh chat.\nPaste the exact error message.\nSay what you expected to happen.\nAsk for a smaller step."
+    },
+    {
+      "type": "image",
+      "title": "Know when to double check",
+      "src": "media/trust.svg",
+      "alt": "Two columns: usually fine to lean on AI, and times to double check",
+      "caption": "Boilerplate and examples: handy.\nSecurity and money: double check."
+    },
+    {
+      "type": "text",
+      "title": "When NOT to trust the output",
+      "body": "Made-up functions or libraries.\nOld advice that no longer works.\nSecurity, passwords and payments.\nAnything you can't explain yourself."
+    },
+    {
+      "type": "image",
+      "title": "Save your work in small steps",
+      "src": "media/save-steps.jpg",
+      "alt": "A staircase of small steps with a flag at each landing",
+      "caption": "Keep a copy before each big change.\nTools like Git let you undo safely.\nSmall steps make bugs easy to find."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask your teen to walk you through a piece of code the AI wrote.\n• Ask: what would you check before trusting it?\n• Look at a prompt together and make it more specific.\n• Talk about the difference between using code and understanding it."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "General practical advice for working with AI coding assistants.\nNo specific pages or statistics are cited.\nSee SOURCES.md."
+    }
+  ]
+}

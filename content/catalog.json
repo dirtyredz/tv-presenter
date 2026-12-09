@@ -373,6 +373,48 @@
           "cover": "media/cover.svg"
         }
       ]
+    },
+    {
+      "id": "ai-for-teens",
+      "title": "AI for Teens",
+      "lessons": [
+        {
+          "id": "ai1-what-ai-is",
+          "title": "What AI is (and isn't)",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ai2-building-with-ai",
+          "title": "Building software with AI",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ai3-mini-project",
+          "title": "Mini project: build with an AI helper",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ai4-using-ai-honestly",
+          "title": "Using AI honestly",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ai5-safety-privacy",
+          "title": "AI safety and privacy",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        },
+        {
+          "id": "ai6-careers-and-future",
+          "title": "Careers and the future",
+          "ages": "13-17",
+          "cover": "media/cover.svg"
+        }
+      ]
     }
   ]
 }

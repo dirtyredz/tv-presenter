@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "id": "ai6-careers-and-future",
+  "title": "Careers and the future",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "image",
+      "title": "Careers and the future",
+      "src": "media/future-hero.jpg",
+      "alt": "A teenager looking toward a bright horizon with a friendly robot",
+      "caption": "AI is changing how many jobs work.\nNobody knows exactly how it will go.\nBut you can prepare, calmly."
+    },
+    {
+      "type": "image",
+      "title": "What AI developers do",
+      "src": "media/ai-dev-work.jpg",
+      "alt": "A small team at screens with charts and data blocks",
+      "caption": "They design and build AI-powered tools.\nThey collect and clean data.\nThey test, fix and improve the results."
+    },
+    {
+      "type": "image",
+      "title": "Jobs around AI",
+      "src": "media/jobs.svg",
+      "alt": "Three groups: people who build AI, people who check it, people who use it",
+      "caption": "Building, checking and using.\nThere is room for many kinds of people."
+    },
+    {
+      "type": "image",
+      "title": "Other jobs around AI",
+      "src": "media/jobs-collage.jpg",
+      "alt": "A nurse, a teacher and an artist each using a tablet",
+      "caption": "Testers who look for mistakes.\nPeople who study safety and ethics.\nDesigners who make tools easy to use.\nTeachers, nurses, artists who use it well."
+    },
+    {
+      "type": "image",
+      "title": "Four lasting skills",
+      "src": "media/skills.svg",
+      "alt": "Four skills: curious, solve problems, communicate, keep learning",
+      "caption": "Tools change. These stay.\nYou can practice all four today."
+    },
+    {
+      "type": "image",
+      "title": "Skills grow with practice",
+      "src": "media/skills-growth.gif",
+      "alt": "Animation: a line growing steeply for keep practicing and flat for stop learning",
+      "caption": "Solving problems step by step.\nStaying curious and asking good questions."
+    },
+    {
+      "type": "text",
+      "title": "Math and CS basics",
+      "body": "Logic, algebra and data sense help.\nSo does knowing how programs work.\nThese help you judge AI output.\nYou can't check what you don't understand."
+    },
+    {
+      "type": "image",
+      "title": "How to keep learning",
+      "src": "media/keep-learning.jpg",
+      "alt": "A group of teens at a school coding club",
+      "caption": "Build small things regularly.\nRead documentation, not just chat answers.\nJoin a club or a school coding group.\nAsk for help, and help others too."
+    },
+    {
+      "type": "text",
+      "title": "Build a portfolio",
+      "body": "A portfolio shows what you can do.\nTwo or three small finished projects.\nWrite what you built and what you learned.\nKeep it free of private details."
+    },
+    {
+      "type": "image",
+      "title": "Make a portfolio piece",
+      "src": "media/portfolio-build.gif",
+      "alt": "Animation: three cards appear: build, write, share",
+      "caption": "Honest notes beat fancy claims.\nSay where AI helped."
+    },
+    {
+      "type": "text",
+      "title": "Nobody has a crystal ball",
+      "body": "Predictions about AI are often wrong.\nBe wary of both hype and doom.\nStay flexible and keep learning.\nYour habits matter more than a forecast."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask your teen what kind of problem they enjoy solving.\n• Find a local or online club to join together.\n• Ask: which skill from today do you want to practice?\n• Help them choose one small project for a portfolio."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "General career and learning advice.\nNo specific pages or statistics are cited.\nSee SOURCES.md."
+    }
+  ]
+}

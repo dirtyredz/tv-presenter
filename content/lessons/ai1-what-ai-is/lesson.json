@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "ai1-what-ai-is",
+  "title": "What AI is (and isn't)",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "image",
+      "title": "What AI is (and isn't)",
+      "src": "media/robot-thinking.jpg",
+      "alt": "A friendly robot with a thought bubble full of puzzle pieces",
+      "caption": "Chatbots can write, explain and code.\nBut they are not magic, and not human.\nLet's see what is really going on."
+    },
+    {
+      "type": "text",
+      "title": "So what is \"AI\"?",
+      "body": "Software that finds patterns in data.\nA chatbot is one kind: a language model.\nIt works with words, not understanding."
+    },
+    {
+      "type": "image",
+      "title": "Autocomplete, but huge",
+      "src": "media/next-word.gif",
+      "alt": "Animation: a sentence grows one word at a time as the model picks the likeliest next word",
+      "caption": "Your phone guesses your next word.\nA language model does that at giant scale.\nLikely is not the same as true."
+    },
+    {
+      "type": "image",
+      "title": "How a chatbot answers",
+      "src": "media/answer.svg",
+      "alt": "Four steps: you ask, it guesses the next word, it adds the word, it repeats",
+      "caption": "It writes one small piece at a time.\nEach piece is a best guess."
+    },
+    {
+      "type": "image",
+      "title": "Where does it learn?",
+      "src": "media/library-of-text.jpg",
+      "alt": "A robot surrounded by huge towers of books and papers",
+      "caption": "It was trained on a huge pile of text.\nBooks, websites, code and more.\nIt learns patterns, not a list of facts."
+    },
+    {
+      "type": "image",
+      "title": "Training vs. asking",
+      "src": "media/training.svg",
+      "alt": "Three steps: read lots of text, learn patterns, write new text for each question",
+      "caption": "Training happens first, once.\nAnswers are built fresh every time."
+    },
+    {
+      "type": "image",
+      "title": "Why does it sound so sure?",
+      "src": "media/confident-robot.jpg",
+      "alt": "A robot standing proudly with arms crossed while a small question mark floats near it",
+      "caption": "It is built to write fluent, smooth text.\nSmooth writing sounds confident.\nConfidence is style, not proof."
+    },
+    {
+      "type": "image",
+      "title": "Hallucinations",
+      "src": "media/made-up-facts.jpg",
+      "alt": "A robot drawing imaginary creatures and buildings on a map",
+      "caption": "Sometimes it makes things up.\nFake facts, fake quotes, fake sources.\nIt is filling a gap with a likely guess."
+    },
+    {
+      "type": "image",
+      "title": "Trust, but check",
+      "src": "media/check-loop.gif",
+      "alt": "Animation cycling through ask, doubt and verify",
+      "caption": "The bigger the claim, the more you check.\nNames, dates and numbers first."
+    },
+    {
+      "type": "text",
+      "title": "What AI can't do",
+      "body": "It does not feel or care about you.\nIt does not know today's news by itself.\nIt can't see what you have not shown it.\nIt does not take responsibility. You do."
+    },
+    {
+      "type": "image",
+      "title": "Try this experiment",
+      "src": "media/teen-experiment.jpg",
+      "alt": "A teenager comparing two chat windows on a laptop",
+      "caption": "Ask a chatbot the same question twice.\nDo the answers match?\nNow ask about something very obscure.\nDid it admit it didn't know, or bluff?"
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Ask your teen to show you a chatbot answer, then check one claim in it together.\n• Ask: when would a confident wrong answer actually matter?\n• Try the same question on two tools and compare.\n• Talk about what a human knows that a chatbot does not."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "General knowledge about how large language models work.\nNo specific pages or statistics are cited.\nSee SOURCES.md."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "ai5-safety-privacy",
+  "title": "AI safety and privacy",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "image",
+      "title": "AI safety and privacy",
+      "src": "media/safety-hero.jpg",
+      "alt": "A teenager holding a phone with a friendly shield beside them",
+      "caption": "AI is powerful, and so are scams.\nA few habits keep you safe.\nYou don't need to be scared.\nYou just need to be smart."
+    },
+    {
+      "type": "image",
+      "title": "Share or keep private?",
+      "src": "media/share.svg",
+      "alt": "Two columns: fine to share, and keep private",
+      "caption": "Don't type these into a chatbot:\n• Full name, address, school\n• Phone number, passwords\n• Photos of you or your ID"
+    },
+    {
+      "type": "image",
+      "title": "Other people's info",
+      "src": "media/friends-photos.jpg",
+      "alt": "A teenager hesitating to upload a friend's photo while the friend looks uneasy",
+      "caption": "Don't upload friends' photos or chats.\nThey didn't agree to that.\nDon't make AI images of real people\nto embarrass or fake them."
+    },
+    {
+      "type": "image",
+      "title": "Deepfakes",
+      "src": "media/deepfake.jpg",
+      "alt": "Two similar faces side by side, one slightly glitchy",
+      "caption": "AI can make fake photos, voices, videos.\nThey can look very real.\nMaking fakes of someone can hurt them,\nand can break school rules or laws."
+    },
+    {
+      "type": "image",
+      "title": "Spotting clues",
+      "src": "media/deepfake-clues.gif",
+      "alt": "Animation: clues appear one by one such as odd hands and blurry edges",
+      "caption": "Clues fade. Always check the source."
+    },
+    {
+      "type": "image",
+      "title": "Voice-clone scams",
+      "src": "media/voice-scam.jpg",
+      "alt": "A phone with sound waves and a worried teenager",
+      "caption": "A scammer can copy a voice from a short clip.\nThe call says \"I'm in trouble, send money\".\nSlow down. Don't trust the voice alone."
+    },
+    {
+      "type": "image",
+      "title": "A scary urgent message",
+      "src": "media/scam-warning.gif",
+      "alt": "Animation: an urgent message, then a stop sign, then safe steps",
+      "caption": "Scams push you to hurry.\nDon't."
+    },
+    {
+      "type": "image",
+      "title": "Weird urgent message?",
+      "src": "media/scam.svg",
+      "alt": "Four steps: pause, call back on a known number, use a family code word, tell an adult",
+      "caption": "Pause. Call back on a number you know.\nAsk for the family code word."
+    },
+    {
+      "type": "text",
+      "title": "Bias in AI",
+      "body": "AI learns from human-made data.\nPeople's unfairness can be in that data.\nSo answers can be unfair or one-sided.\nAsk: who might be left out here?"
+    },
+    {
+      "type": "text",
+      "title": "Code safety",
+      "body": "Never paste passwords or API keys\ninto a chat or a public project.\nDon't run code you don't understand.\nIt could delete files or send your data.\nAsk the AI to explain it first."
+    },
+    {
+      "type": "image",
+      "title": "Ask a trusted adult",
+      "src": "media/trusted-adult.jpg",
+      "alt": "A teenager talking with a parent on a couch",
+      "caption": "Ask when something feels off.\nWhen someone asks for money or photos.\nWhen you made a mistake and feel stuck.\nAsking early is smart, never silly."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Agree on a family code word for emergency calls.\n• Check the privacy settings of the tools they use.\n• Ask: what would you do if a friend's voice asked for money?\n• Make it clear they can always come to you, no blame."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "General online-safety and privacy advice.\nNo specific pages or statistics are cited.\nSee SOURCES.md."
+    }
+  ]
+}

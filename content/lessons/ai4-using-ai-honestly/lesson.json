@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "ai4-using-ai-honestly",
+  "title": "Using AI honestly",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "image",
+      "title": "Using AI honestly",
+      "src": "media/honest-hero.jpg",
+      "alt": "A teenager studying with a friendly robot tutor and books",
+      "caption": "AI can help you learn a lot.\nIt can also help you cheat yourself.\nThe difference is how you use it."
+    },
+    {
+      "type": "image",
+      "title": "Know your school's rules",
+      "src": "media/school-rules.jpg",
+      "alt": "A teacher and a student talking in a classroom",
+      "caption": "Rules differ by school and by class.\nSome allow AI, some ban it.\nIf it is unclear, ask your teacher first."
+    },
+    {
+      "type": "image",
+      "title": "Tutor or ghostwriter?",
+      "src": "media/tutor.svg",
+      "alt": "Two columns: tutor helps you learn, ghostwriter does the work for you",
+      "caption": "A tutor makes you stronger.\nA ghostwriter makes you dependent."
+    },
+    {
+      "type": "text",
+      "title": "Good ways to use it",
+      "body": "Explain a topic in simpler words.\nQuiz you before a test.\nGive feedback on your own draft.\nExplain why your code has a bug."
+    },
+    {
+      "type": "image",
+      "title": "Be honest about the help",
+      "src": "media/be-honest.jpg",
+      "alt": "A teenager showing notes to a nodding teacher",
+      "caption": "If AI helped, say so.\n\"I used AI to brainstorm and check grammar.\"\nNever hand in its work as all yours."
+    },
+    {
+      "type": "image",
+      "title": "Check the facts",
+      "src": "media/check-facts.jpg",
+      "alt": "A teenager with a magnifying glass over a page with doubtful speech bubbles",
+      "caption": "AI can invent facts and sources.\nLook up key claims yourself.\nYou are responsible for what you submit."
+    },
+    {
+      "type": "image",
+      "title": "A quick fact check",
+      "src": "media/factcheck-loop.gif",
+      "alt": "Animation cycling through spot, find, compare",
+      "caption": "Use a trusted source, not just another chatbot."
+    },
+    {
+      "type": "text",
+      "title": "Citing AI help",
+      "body": "Rules for this are still changing.\nAsk your teacher how they want it shown.\nUseful to note: tool, date, what you asked.\nSave your chat in case anyone asks."
+    },
+    {
+      "type": "image",
+      "title": "Learning vs. shortcutting",
+      "src": "media/learning-growth.gif",
+      "alt": "Animation: a line growing steeply for try first and flat for copying the answer",
+      "caption": "Struggling a bit is how the brain learns.\nTry first. Ask for help second."
+    },
+    {
+      "type": "image",
+      "title": "Try first, ask second",
+      "src": "media/try-first.jpg",
+      "alt": "A teenager thinking over homework while a robot waits patiently",
+      "caption": "If AI does the thinking, you skip the gain.\nTest: could you do it again without AI?"
+    },
+    {
+      "type": "image",
+      "title": "If you slip up",
+      "src": "media/own-it.jpg",
+      "alt": "A teenager and a parent talking calmly on a sofa",
+      "caption": "It happens. Own it early.\nTalk to the teacher before they find out.\nSay what happened, calmly and honestly.\nThen redo the work yourself."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Read your teen's school AI policy together.\n• Ask: where is the line between help and cheating for you?\n• Agree what honest AI help looks like at home.\n• Let them teach you how they use it for study."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "General advice on academic honesty and checking facts.\nFollow your own school's current AI policy.\nSee SOURCES.md."
+    }
+  ]
+}

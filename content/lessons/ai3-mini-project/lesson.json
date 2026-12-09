@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "ai3-mini-project",
+  "title": "Mini project: build with an AI helper",
+  "ages": "13-17",
+  "slides": [
+    {
+      "type": "image",
+      "title": "Mini project time",
+      "src": "media/project-hero.jpg",
+      "alt": "A teenager at a laptop with a lightbulb and a small robot",
+      "caption": "Let's build a tiny web game with AI.\nA number guessing game.\nYou do the thinking. The AI helps type.\nAim for one hour, not perfection."
+    },
+    {
+      "type": "text",
+      "title": "Pick a tiny idea",
+      "body": "Small is the secret.\nOne page. One job. No accounts.\nOur idea: computer picks 1 to 100.\nYou guess. It says higher or lower."
+    },
+    {
+      "type": "image",
+      "title": "The project loop",
+      "src": "media/project-loop.gif",
+      "alt": "Animation cycling through idea, prompt, run, tweak",
+      "caption": "Go around the loop many times.\nEach trip makes it better."
+    },
+    {
+      "type": "text",
+      "title": "Step 1: your first prompt",
+      "body": "Try:\n\"Make a number guessing game in one\nHTML file. Pick a number 1 to 100.\nSay higher or lower. Keep it simple.\""
+    },
+    {
+      "type": "image",
+      "title": "Step 2: run it",
+      "src": "media/run-it.jpg",
+      "alt": "A teenager double-clicking a file and a game opening in a browser window",
+      "caption": "Save the code as game.html.\nDouble-click the file to open it.\nIt runs in your web browser.\nPlay it. Does it work?"
+    },
+    {
+      "type": "text",
+      "title": "Step 3: tweak it",
+      "body": "Ask for one change at a time:\n\"Count how many guesses I take.\"\n\"Add a Play Again button.\"\n\"Make the colors darker.\""
+    },
+    {
+      "type": "image",
+      "title": "The game in action",
+      "src": "media/game-demo.gif",
+      "alt": "Animation: guesses of 50, 75, 63 and 68 with higher and lower hints",
+      "caption": "Higher, lower, higher... got it!"
+    },
+    {
+      "type": "image",
+      "title": "Step 4: break it on purpose",
+      "src": "media/break-it.jpg",
+      "alt": "A teenager poking a screen while cartoon bugs scatter",
+      "caption": "Type a letter instead of a number.\nType 0. Type 1000. Leave it empty.\nFinding bugs is real developer work."
+    },
+    {
+      "type": "image",
+      "title": "Debug by asking",
+      "src": "media/debug.svg",
+      "alt": "Three steps: copy the problem, say what you expected, read the fix",
+      "caption": "Tell it what you saw and wanted.\nThen read the fix before using it."
+    },
+    {
+      "type": "image",
+      "title": "Understand every line",
+      "src": "media/understand.jpg",
+      "alt": "A teenager explaining code to a rubber duck",
+      "caption": "Ask: \"explain this code line by line\".\nThen explain it back in your own words.\nChange a number. Predict what happens."
+    },
+    {
+      "type": "text",
+      "title": "Make it yours",
+      "body": "Ideas to try:\n• A limit of 7 guesses\n• Funny messages for wrong guesses\n• Your own colors and title"
+    },
+    {
+      "type": "image",
+      "title": "Keep it safe to share",
+      "src": "media/share-safe.jpg",
+      "alt": "A teenager showing a laptop game to family around a table",
+      "caption": "Don't put your name, school or address in.\nNever paste passwords or keys into a prompt.\nSay you built it with AI help."
+    },
+    {
+      "type": "text",
+      "title": "Talk about it",
+      "body": "For the grown-up:\n• Sit with your teen while they play their finished game.\n• Ask them to explain one part of the code to you.\n• Ask what they would change next, and why.\n• Celebrate that they finished something small."
+    },
+    {
+      "type": "text",
+      "title": "Sources",
+      "body": "General practical advice for a beginner web project.\nNo specific pages or statistics are cited.\nSee SOURCES.md."
+    }
+  ]
+}
